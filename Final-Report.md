@@ -61,6 +61,11 @@
 
 ## Acknowledgements
 
+- SRI for funding and framework
+- CHPC
+
 ## References
 
 ## Author contributions
+
+All authors contributed to planning the Markov chains and generating configurations.
