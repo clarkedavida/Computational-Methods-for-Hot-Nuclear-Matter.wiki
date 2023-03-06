@@ -10,6 +10,13 @@
 
 ### What is QCD?
 
+Quantum Chromodynamics (QCD) is the theoretical framework of not only the interaction between quarks by gluons, but also the interaction of gluons with each other. The force carrier in QCD is the gluon, similar to what photons are in quantum electrodynamics. Unlike photons, gluons can stick together to form glueballs, which photons cannot do.
+
+The nucleus of an atom is made up of protons and neutrons. These protons and neutrons are made of different kinds of quarks respectively. The proton is made of two up quarks and one down quark, and the neutron is made of two down quarks and one up quark. Up and down are two different types or “species” of quarks that have different electric charges. These charges are what cause protons and neutrons to have respective charges of 1 and 0. The strong force is the force that not only binds quarks to make protons and neutrons, but also holds protons and neutrons together in the nucleus, and it occurs because of interactions/exchanges of gluons. 
+
+A gluon is the elementary particle that makes the strong force possible as it is what binds quarks together to form hadrons (particles made up of two or more quarks) and keeps nuclei together. Heuristically, one can think of this particle as a spring holding hadrons together. It is like a spring in the following sense: the farther two strongly-interacting particles get from each other, the stronger the interaction becomes and the more energy is required to separate them further.
+
+
 ### What are phase transitions?
 
 ### What is the deconfinement transition?
@@ -68,4 +75,4 @@
 
 ## Author contributions
 
-All authors contributed to planning the Markov chains and generating configurations.
+All authors contributed to planning the Markov chains and generating configurations. DM wrote the "what is QCD" subsection.
