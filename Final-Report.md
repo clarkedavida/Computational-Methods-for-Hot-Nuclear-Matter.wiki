@@ -46,6 +46,11 @@ A gluon is the elementary particle that makes the strong force possible as it is
 
 ### How to store space-time on a computer?
 
+Effectively all computers use the binary system for storage of information (a handful of ternary computers have existed historically). In essence, binary numbers can be represented as a 1 or a 0, and different structures created by arrangements of either of those states can represent different information. The transistor is the modern method for storing these states physically and is therefore a fundamental component of modern computing. 
+
+Pointers are a means of connecting software and hardware. I understand them to be a reference made within a computer program to a piece of information stored within a computer's memory. This reference is called an address.
+
+
 ### How to make new configurations?
 
 ### How to speed things up?
