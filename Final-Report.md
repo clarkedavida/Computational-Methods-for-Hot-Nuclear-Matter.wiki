@@ -76,11 +76,14 @@ We can picture this in reality with CPU cores/threads. If we have a CPU with mul
 
 ## Acknowledgements
 
-- SRI for funding and framework
-- CHPC
+We would like to thank the folks organizing the Science Research Initiative (SRI) for managing that framework, without which this project would not exist. DAC is especially grateful for their support, patience, and encouragement.
+DAC would also like to thank Carleton DeTar for letting him know about the SRI opportunity and for being a knowledgeable and empathetic mentor and friend.
+
+The support and resources from the Center for High Performance Computing at the University of Utah are gratefully acknowledged.
 
 ## References
 
 ## Author contributions
 
-All authors contributed to planning the Markov chains and generating configurations. DM wrote the "what is QCD" subsection.
+DAC led the project and is an author of the SIMULATeQCD code.
+All authors contributed to planning the Markov chains and generating configurations. KE wrote the "How to speed things up?" subsection. DM wrote the "what is QCD" subsection.
