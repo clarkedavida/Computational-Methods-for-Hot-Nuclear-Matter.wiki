@@ -59,8 +59,13 @@ something like
   $|\langle P\rangle|^2\sim\exp\left[-\frac{F_{q\bar{q}}(\infty,T)}{T}\right].$ 
 
 Since $F_{q\bar{q}}$ is growing linearly with separation at low temperatures
-due to confinement, the RHS of the above equation is zero.
+due to confinement, the RHS of the above equation is zero. 
 
+This argument shows that the $\langle P\rangle$ is the order parameter of the deconfinement transition when the quark masses are infinite. In particular we find
+
+$\langle P\rangle=0$  means confined
+
+$\langle P\rangle>0$ means deconfined
 
 
 ### How will we deal with systematic errors?
