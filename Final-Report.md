@@ -30,6 +30,39 @@ As mentioned above, we are interested in learning about when nucleons such as pr
 
 ### How will we diagnose confinement?
 
+The Polyakov loop is given on the lattice by
+
+$P_{\vec{x}}\equiv\frac{1}{3}{\rm tr}\prod_\tau U_4(\vec{x},\tau),$
+
+i.e. the Polyakov loop at a spatial site $\vec{x}$ is the product over all links starting at $\vec{x}$ pointing in the time direction. Since, as discussed above, the lattice has periodic BCs, this product closes on itself at the boundary, and hence is a loop. Heuristically, the Polyakov loop represents an infinitely heavy quark at the spatial site $\vec{x}$.
+For the purpose of probing confinement, it
+is convenient to define the spatial average of the Polyakov loop,
+
+$P\equiv\frac{1}{N_s^3}\sum_{\vec{x}}P_{\vec{x}}.$
+
+The Polyakov loop relates to $F_{q\bar{q}}$,
+the free energy of an infinitely heavy quark-antiquark pair in
+at temperature $T$ by [[4]](#4), [[5]](#5)
+
+  $\exp\left[-\frac{F_{q\bar{q}}(r,T)}{T}\right] =\langle P_{\vec{x}}P^\dagger_{\vec{y}}\rangle,\qquad rT=|\vec{x}-\vec{y}|/N_\tau.$
+
+At low temperatures, the Polyakov loop expectation value
+$\langle |P|\rangle$ is zero. One way to see this is as follows:
+Note that at large $r$, $P_{\vec{x}}$ and $P_{\vec{y}}$ are more or less
+uncorrelated; therefore one finds
+
+  $\langle P_{\vec{x}}P^\dagger_{\vec{y}}\rangle\approx\langle P_{\vec{x}}\rangle\langle P^\dagger_{\vec{y}}\rangle=\langle P\rangle\langle P^\dagger\rangle=\langle P\rangle\langle P\rangle^\dagger=|\langle P\rangle|^2.$
+
+From the equation for the quark-antiquark free energy, we can write[<sup>b</sup>](#b)
+something like
+
+  $|\langle P\rangle|^2\sim\exp\left[-\frac{F_{q\bar{q}}(\infty,T)}{T}\right].$ 
+
+Since $F_{q\bar{q}}$ is growing linearly with separation at low temperatures
+due to confinement, the RHS of the above equation is zero.
+
+
+
 ### How will we deal with systematic errors?
 
 
@@ -61,11 +94,46 @@ We can picture this in reality with CPU cores/threads. If we have a CPU with mul
 
 ## Results: computational setup
 
-### What did we use to generate configurations?
+### What software did we use?
 
 ### How many configurations were made?
 
-### What did we use to analyze data?
+| $N_\tau$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
+|---        |---       |---       |---             |
+| 6         | 5.687    | 198      |                |
+|           | 5.778    | 246      |                | 
+|           | 6.818    | 268      |                | 
+|           | 5.859    | 291      |                | 
+|           | 5.89425  | 311      |                | 
+|           | 5.921    | 327      |                |
+|           | 5.597    | 349      |                | 
+|           | 6.150    | 478      |                | 
+| 8         | 5.811    | 198      |                | 
+|           | 5.923    | 246      |                |
+|           | 5.971    | 268      |                | 
+|           | 6.019    | 291      |                | 
+|           | 6.06239  | 312      |                |
+|           | 6.091    | 327      |                |
+|           | 6.133    | 349      |                | 
+|           | 6.348    | 478      |                | 
+| 10        | 5.926    | 198      |                | 
+|           | 6.053    | 246      |                | 
+|           | 6.106    | 268      |                | 
+|           | 6.160    | 291      |                | 
+|           | 6.20873  | 313      |                | 
+|           | 6.238    | 327      |                | 
+|           | 6.283    | 349      |                | 
+|           | 6.512    | 478      |                | 
+| 12        | 6.031    | 198      |                | 
+|           | 6.169    | 246      |                | 
+|           | 6.227    | 268      |                | 
+|           | 6.284    | 291      |                | 
+|           | 6.33514  | 313      |                | 
+|           | 6.367    | 327      |                | 
+|           | 6.414    | 349      |                | 
+|           | 6.652    | 478      |                |  
+
+### How do we know our data are robust?
 
 
 ## Results: deconfinement temperature
@@ -86,6 +154,13 @@ The support and resources from the Center for High Performance Computing at the 
 <a id="a">[a]</a>
 Infinitely heavy quarks require infinite energy to move; hence they do not move and are therefore sometimes called _static quarks_. One can argue that a theory with static quarks is mathematically equivalent to a theory with no quarks at all, i.e. both theories will predict the same expectation values. This means that, depending on your perspective, you can view a pure $SU(3)$ theory as a theory with gluons and either (i) no quarks or (ii) static quarks.
 
+<a id="b">[b]</a>
+You may wonder how we jumped from $|\langle P\rangle|^2$ to $\langle|P|\rangle^2$, since it is generally
+speaking not mathematically permissible to move the absolute value inside the
+expectation value. It turns out that in the infinite volume limit this is
+permissible. The reason is that $\langle({\rm Im} P)^2\rangle$
+will approach zero as the spatial volume $N_s^3$ approaches infinity.
+
 ## References
 
 <a id="1">[1]</a> 
@@ -100,6 +175,15 @@ Phys. Rev. Lett., 30(26):1346–1349, 1973.
 Wilson, K. G., "Confinement of quarks", Phys. Rev. D, 10(8):
 2445–2459, 1974.
 
+
+<a id="4">[4]</a> 
+L. D. McLerran and B. Svetitsky. "A Monte Carlo study of SU(2) Yang-
+Mills theory at finite temperature", Phys. Lett. B, 98(3):195–198, 1981.
+
+<a id="5">[5]</a> 
+L. D. McLerran and B. Svetitsky. "Quark liberation at high temperature:
+A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
+1981.
 
 ## Author contributions
 
