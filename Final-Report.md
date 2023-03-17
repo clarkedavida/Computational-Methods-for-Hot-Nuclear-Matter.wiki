@@ -28,9 +28,9 @@ A gluon is the elementary particle that makes the strong force possible as it is
 
 ### How will we diagnose confinement?
 
-### How will we deal with systematic errors?
+As mentioned above, we are interested in learning about when nucleons such as protons and neutrons "melt", i.e. we want to answer the question: "At what temperature can we separate quarks"?
 
-### Contextualize this project
+### How will we deal with systematic errors?
 
 
 ## Introduction: statistics of correlated data
@@ -82,6 +82,18 @@ DAC would also like to thank Carleton DeTar for letting him know about the SRI o
 The support and resources from the Center for High Performance Computing at the University of Utah are gratefully acknowledged.
 
 ## References
+
+<a id="1">[1]</a> 
+D. J. Gross and F. Wilczek. Ultraviolet behavior of non-abelian gauge
+theories. Phys. Rev. Lett., 30(26):1343–1346, 1973.
+
+<a id="2">[2]</a> 
+H. D. Politzer. Reliable perturbative results for strong interactions?
+Phys. Rev. Lett., 30(26):1346–1349, 1973.
+
+<a id="3">[3]</a> 
+Wilson, K. G., Confinement of quarks, Phys. Rev. D, 10(8):
+2445–2459, 1974.
 
 ## Author contributions
 
