@@ -192,7 +192,7 @@ A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He also wrote the first paragraph of the "Introduction: lattice" section.
+DAC led the project and is an author of the SIMULATeQCD code. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" section.
 
 KE wrote the "How to speed things up?" subsection. 
 
