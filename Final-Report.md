@@ -93,9 +93,9 @@ Pointers are a means of connecting software and hardware. I understand them to b
 
 ### How to speed things up?
 
-We can speed up computational implementations by using parallel computing. The essence of this concept is taking a calculation or process on a computer, and running portions of it simultaneously. For example, if we want to add the numbers 1 through 10, we can have one process add 1 through 5, and another add 5 through 10. This reduces our calculation from adding 10 individual numbers to adding 5+1=6 numbers. With this example, we can speed it up even further by having more processes occurring at the same time. If we had 5 processing units, we could reduce this calculation to adding 2+3=5 numbers. 
+We can speed up computational implementations by using parallel computing. The essence of this concept is taking a calculation or process on a computer, and running portions of it simultaneously. For example, if we want to add the numbers 1 through 10, we can have one process add 1 through 5, and another add 5 through 10. This reduces our calculation from completing 10 operations to only completing 6. With this example, we can speed it up even further by having more processes occurring at the same time. If we had 5 processing units, we could reduce this calculation to completing 4 operations. 
 
-We can picture this in reality with CPU cores/threads. If we have a CPU with multiple cores, we can have each core do a portion of the work, having them all work in parallel. Otherwise, we can have an array of connected computers, and accomplish the same thing with that. This is how some supercomputers function. 
+We can picture this in reality with CPU cores/threads. If we have a CPU with multiple cores, we can have each core do a portion of the work, having them all work in parallel. Otherwise, we can have an array of connected computers, and accomplish the same thing with that. This is how most supercomputers function. 
 
 Of course, how much we can speed things up by, $S$, is limited to how much of the code can be parallelized, $P \in [0,1]$. It can be represented by using Amdahl's Law:
 
