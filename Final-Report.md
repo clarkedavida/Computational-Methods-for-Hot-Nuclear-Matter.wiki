@@ -101,7 +101,7 @@ Of course, how much we can speed things up by, $S$, is limited to how much of th
 
 $S=\frac{T_s}{T_p}\leq\frac{1}{1-P}$
 
-where $T_s$ and $T_p$ represent the time required for a task done by a computer running code sequentially and in parallelization respectively.
+where $T_s$ and $T_p$ represent the time required for a task done by a computer running code sequentially and in parallelization respectively. Effectively, $S$ is the ratio of time saved through parallelization.
 
 ## Results: computational setup
 
