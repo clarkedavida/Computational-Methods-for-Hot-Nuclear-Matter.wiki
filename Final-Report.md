@@ -97,7 +97,7 @@ We can speed up computational implementations by using parallel computing. The e
 
 We can picture this in reality with CPU cores/threads. If we have a CPU with multiple cores, we can have each core do a portion of the work, having them all work in parallel. Otherwise, we can have an array of connected computers, and accomplish the same thing with that. This is how some supercomputers function. 
 
-Of course, how much we can speed things up by is limited to how much of the code can be parallelized. It can be represented by using Amdahl's Law:
+Of course, how much we can speed things up by, $S$, is limited to how much of the code can be parallelized, $P \in [0,1]$. It can be represented by using Amdahl's Law:
 
 $S=\frac{T_s}{T_p}\leq\frac{1}{1-P}$
 
