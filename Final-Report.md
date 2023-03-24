@@ -76,7 +76,7 @@ Since $F_{q\bar{q}}$ is growing linearly with separation at low temperatures
 due to confinement, the RHS of the above equation is zero.
 Another way of looking at this is that it takes an infinite amount of free energy to add an isolated quark to the 
 system when the expectation of the Polyakov loop vanishes, and therefore color is confined.
-This argument shows that the $\langle P\rangle$ is the order parameter of the deconfinement transition when the quark masses are infinite. In particular we find
+This argument shows that $\langle P\rangle$ is the order parameter of the deconfinement transition when the quark masses are infinite. In particular we find
 
 $\langle P\rangle=0$  means confined
 
