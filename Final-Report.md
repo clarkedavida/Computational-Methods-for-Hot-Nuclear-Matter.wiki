@@ -212,7 +212,7 @@ Wilson, K. G., "Confinement of quarks", Phys. Rev. D, 10(8):
 L. D. McLerran and B. Svetitsky. "A Monte Carlo study of SU(2) Yang-
 Mills theory at finite temperature", Phys. Lett. B, 98(3):195–198, 1981.
 
-<a id="6">[6]</a> 
+<a id="7">[7]</a> 
 L. D. McLerran and B. Svetitsky. "Quark liberation at high temperature:
 A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 1981.
