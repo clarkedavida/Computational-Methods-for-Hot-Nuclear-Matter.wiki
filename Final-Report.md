@@ -19,12 +19,26 @@ A gluon is the elementary particle that makes the strong force possible as it is
 
 ### What are phase transitions?
 
+The simplest examples of phase transitions that everyone is familiar with are the melting of ice, and the boiling of water. In each case the phase transition takes one phase of water to another (solid to liquid and liquid to gas respectively). But there also exist less familiar phases and phase transitions such as supercritical fluids and sublimation (solid to gas).
+Phase transitions also occur in more exotic, less physically fundamental contexts such as protein folding, lipid organization (membrane formation), fish schooling, and bacterial colony growth [[1]](#1).
+Roughly speaking, a _phase_ or _state_ of matter refers to how constituents of that matter organize themselves; within a phase,
+the matter tends to have uniform physical properties. One can bring about a change of phase by adjusting some _control parameter_, such
+as temperature or volume.
+
+Symmetry and order are paramount to the study of phase transitions. There is an almost intuitive understanding that a solid is more "ordered" than a liquid. This order is quantitatively described through the _order parameter_ ($\Psi$). Generally an order parameter is zero for the disordered phase and non-zero for the ordered phase.
+
+Besides indicating phases, order parameters can be used to classify phase transitions. _First-order transitions_ have a discontinuity in the order parameter varied over a control parameter (e.g. temperature) at the point of phase transition and are associated with a latent heat. By contrast, _second-order transitions_ are continuous in the order parameter at the point of phase transition and are not associated with a latent heat. The most familiar example of a first-order transition is the melting of ice into water. As ice is heated at atmospheric pressure its temperature increases until it reaches $0\textdegree$ C. Although more heat is added to the system the temperature does not increase further until a fixed amount of energy (per unit mass) has been added and the ice transitions into water; this is the _latent heat_. Furthermore there is a discontinuity in the density at the critical point. 
+
+In this report, we will study the QCD phase transition when the quark masses are infinite, a simplification sometimes called _pure SU(3)_. 
+The transition from a hadron gas to a quark-gluon plasma in pure SU(3), which we discuss in the next section, is also a first-order phase transition [[2]](#2).
+
+
 ### What is the deconfinement transition?
 
 
 ## Introduction: lattice
 
-As mentioned above, we are interested in learning about when nucleons such as protons and neutrons "melt", i.e. we want to answer the question: "At what temperature/energy can we separate quarks"? One of the first important discoveries related to this question was that of _asymptotic freedom_ in 1973, which is the theoretical observation that as one increases the energy, the interaction strength between quarks and gluons weakens [[1]](#1), [[2]](#2). In 1974, Ken Wilson put forward a new framework for understanding QCD, _lattice field theory_, and within that framework, he argued that in a system with infinitely heavy quarks[<sup>a</sup>](#a), one can expect a phase with confined quarks when $g$ is large, and a phase of free quarks when $g$ is small [[3]](#3).
+As mentioned above, we are interested in learning about when nucleons such as protons and neutrons "melt", i.e. we want to answer the question: "At what temperature/energy can we separate quarks"? One of the first important discoveries related to this question was that of _asymptotic freedom_ in 1973, which is the theoretical observation that as one increases the energy, the interaction strength between quarks and gluons weakens [[3]](#3), [[4]](#4). In 1974, Ken Wilson put forward a new framework for understanding QCD, _lattice field theory_, and within that framework, he argued that in a system with infinitely heavy quarks[<sup>a</sup>](#a), one can expect a phase with confined quarks when $g$ is large, and a phase of free quarks when $g$ is small [[5]](#5).
 
 ### How is the lattice defined?
 
@@ -42,9 +56,9 @@ $P\equiv\frac{1}{N_s^3}\sum_{\vec{x}}P_{\vec{x}}.$
 
 The Polyakov loop relates to $F_{q\bar{q}}$,
 the free energy of an infinitely heavy quark-antiquark pair in
-at temperature $T$ by [[4]](#4), [[5]](#5)
+at temperature $T$ by [[6]](#6), [[7]](#7)
 
-  $\exp\left[-\frac{F_{q\bar{q}}(r,T)}{T}\right] =\langle P_{\vec{x}}P^\dagger_{\vec{y}}\rangle,\qquad rT=|\vec{x}-\vec{y}|/N_\tau.$
+$\exp\left[-\frac{F_{q\bar{q}}(r,T)}{T}\right] =\langle P_{\vec{x}}P^\dagger_{\vec{y}}\rangle,\qquad rT=|\vec{x}-\vec{y}|/N_\tau.$
 
 At low temperatures, the Polyakov loop expectation value
 $\langle |P|\rangle$ is zero. One way to see this is as follows:
@@ -59,8 +73,9 @@ something like
   $|\langle P\rangle|^2\sim\exp\left[-\frac{F_{q\bar{q}}(\infty,T)}{T}\right].$ 
 
 Since $F_{q\bar{q}}$ is growing linearly with separation at low temperatures
-due to confinement, the RHS of the above equation is zero. 
-
+due to confinement, the RHS of the above equation is zero.
+Another way of looking at this is that it takes an infinite amount of free energy to add an isolated quark to the 
+system when the expectation of the Polyakov loop vanishes, and therefore color is confined.
 This argument shows that the $\langle P\rangle$ is the order parameter of the deconfinement transition when the quark masses are infinite. In particular we find
 
 $\langle P\rangle=0$  means confined
@@ -174,31 +189,39 @@ will approach zero as the spatial volume $N_s^3$ approaches infinity.
 
 ## References
 
-<a id="1">[1]</a> 
+<a id="1">[1]</a>
+R. Solè, _Phase Transitions_, Princeton University Press, 2011.
+
+<a id="2">[2]</a>
+M. Fukugita, M. Okawa, and A. Ukawa. "Order of the deconfining phase transition in SU(3) lattice gauge theory",
+Phys. Rev. Lett., 63(17):1768-1771, 1989.
+
+<a id="3">[3]</a> 
 D. J. Gross and F. Wilczek. "Ultraviolet behavior of non-abelian gauge
 theories", Phys. Rev. Lett., 30(26):1343–1346, 1973.
 
-<a id="2">[2]</a> 
+<a id="4">[4]</a> 
 H. D. Politzer. "Reliable perturbative results for strong interactions?",
 Phys. Rev. Lett., 30(26):1346–1349, 1973.
 
-<a id="3">[3]</a> 
+<a id="5">[5]</a> 
 Wilson, K. G., "Confinement of quarks", Phys. Rev. D, 10(8):
 2445–2459, 1974.
 
-
-<a id="4">[4]</a> 
+<a id="6">[6]</a> 
 L. D. McLerran and B. Svetitsky. "A Monte Carlo study of SU(2) Yang-
 Mills theory at finite temperature", Phys. Lett. B, 98(3):195–198, 1981.
 
-<a id="5">[5]</a> 
+<a id="6">[6]</a> 
 L. D. McLerran and B. Svetitsky. "Quark liberation at high temperature:
 A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 1981.
 
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" section.
+DAC led the project and is an author of the SIMULATeQCD code. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" subsection.
+
+CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection.
 
 KE wrote the "How to speed things up?" subsection. 
 
