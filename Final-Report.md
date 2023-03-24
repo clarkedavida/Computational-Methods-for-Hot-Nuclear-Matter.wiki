@@ -202,6 +202,8 @@ DAC led the project and is an author of the SIMULATeQCD code. He also wrote the 
 
 KE wrote the "How to speed things up?" subsection. 
 
+EW wrote the "How to store space-time on a computer" subsection.
+
 DM wrote the "what is QCD" subsection.
 
 All authors contributed to planning the Markov chains and generating configurations. 
