@@ -172,8 +172,6 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 
 ## Results: deconfinement temperature
 
-## Results: string tension (if time permits)
-
 ## Summary
 
 ## Acknowledgements
