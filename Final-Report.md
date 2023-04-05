@@ -14,7 +14,7 @@ Quantum Chromodynamics (QCD) is the theoretical framework of not only the intera
 
 The nucleus of an atom is made up of protons and neutrons. These protons and neutrons are made of different kinds of quarks respectively. The proton is made of two up quarks and one down quark, and the neutron is made of two down quarks and one up quark. Up and down are two different types or “species” of quarks that have different electric charges. These charges are what cause protons and neutrons to have respective charges of 1 and 0. The strong force is the force that not only binds quarks to make protons and neutrons, but also holds protons and neutrons together in the nucleus, and it occurs because of interactions/exchanges of gluons. 
 
-A gluon is the elementary particle that makes the strong force possible as it is what binds quarks together to form hadrons (particles made up of two or more quarks) and keeps nuclei together. Heuristically, one can think of this particle as a spring holding hadrons together. It is like a spring in the following sense: the farther two strongly-interacting particles get from each other, the stronger the interaction becomes and the more energy is required to separate them further. The interaction strength is parameterized by a quantity called the _coupling_; conventionally it is indicated with the letter $g$, with $g\ll1$ indicating _weak coupling_ and $g\gg1$ indicating _strong coupling_.
+A gluon is the elementary particle that makes the strong force possible as it is what binds quarks together to form hadrons (particles made up of two or more quarks) and keeps nuclei together. Heuristically, one can think of this particle as a spring holding hadrons together. It is like a spring in the following sense: the farther two strongly-interacting particles get from each other, the stronger the interaction becomes and the more energy is required to separate them further. The interaction strength is parameterized by a quantity called the _coupling_; conventionally it is indicated with the letter $g$, with $g\ll1$ indicating _weak coupling_ or small interaction strength and $g\gg1$ indicating _strong coupling_ or large strength.
 
 
 ### What are phase transitions?
@@ -157,7 +157,15 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 |           | 6.33514  | 313      |                | 
 |           | 6.367    | 327      |                | 
 |           | 6.414    | 349      |                | 
-|           | 6.652    | 478      |                |  
+|           | 6.652    | 478      |                |
+| 14        | 6.128    | 198      | 862            | 
+|           | 6.274    | 246      | 856            | 
+|           | 6.334    | 268      | 855            | 
+|           | 6.394    | 291      | 862            | 
+|           | 6.4473   | 313      | 869            | 
+|           | 6.480    | 327      | 868            | 
+|           | 6.529    | 349      | 719            | 
+|           | 6.773    | 478      | 701            | 
 
 ### How do we know our data are robust?
 
@@ -219,14 +227,14 @@ A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" subsection.
+DAC led the project and is an author of the SIMULATeQCD code. He generated $N_\tau=14$ data. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" subsection.
 
-CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection.
+CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection. He generated $N_\tau=10$ data.
 
-KE wrote the "How to speed things up?" subsection. 
+KE wrote the "How to speed things up?" subsection. He generated $N_\tau=12$ data.
 
-EW wrote the "How to store space-time on a computer" subsection.
+EW wrote the "How to store space-time on a computer" subsection. He generated $N_\tau=8$ data.
 
-DM wrote the "what is QCD" subsection.
+DM wrote the "what is QCD" subsection. He generated $N_\tau=6$ data.
 
 All authors contributed to planning the Markov chains and generating configurations. 
