@@ -112,6 +112,8 @@ We can speed up computational implementations by using parallel computing. The e
 
 We can picture this in reality with CPU cores/threads. If we have a CPU with multiple cores, we can have each core do a portion of the work, having them all work in parallel. Otherwise, we can have an array of connected computers, and accomplish the same thing with that. This is how most supercomputers function. 
 
+In our $SU(3)$ calculations, we will be using a cluster of GPUs in parallel to speed up our code. GPUs (Graphics Processing Unit) are used in many cases over traditional CPUS, as GPUs are inherently built for computing workloads in a parallel fashion within their processing cores. In our case, we will be using Nvidia 2080ti GPUs, which utilize the CUDA (Compute Unified Device Architecture) architecture within their processing cores. Therefore, having workloads done by GPUs can be many magnitudes faster.
+
 Of course, how much we can speed things up by, $S$, is limited to how much of the code can be parallelized, $P \in [0,1]$. It can be represented by using Amdahl's Law:
 
 $S=\frac{T_s}{T_p}\leq\frac{1}{1-P}$
