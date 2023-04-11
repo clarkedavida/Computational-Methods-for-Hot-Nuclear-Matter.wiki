@@ -48,12 +48,12 @@ A property unique to gluons is their ability to stick together and form particle
 
 Lattices have periodic boundary conditions, meaning that if you get to the edge of the lattice, you loop back around to the beginning of the direction you came from. This is described by the equation
 
-$x+aN_\hat{\mu}＝x,$
+$x+aN_\mu＝x,$
 
 where $\hat{\mu}$ is the unit vector and $\mu$ is the direction. $N_\mu$ is the number of sites in the $\mu$ direction. Limiting space-time into a box and making it discrete changes math in multiple ways, including turning all integrals into sums and derivatives into finite differences. One recovers the definitions of derivatives and integrals by taking the limit as $a\to0$.
 
 Links are what connect points on the lattice. Two neighboring sites $x$ and $x+a\hat{\mu}$ are connected
-by the link $U_\mu(x)\in$SU(3). Any path $\mathcal{C}$ on the lattice can be associated with the product of 
+by the link $U_\mu(x)\in$ SU(3). Any path $\mathcal{C}$ on the lattice can be associated with the product of 
 all the links along that path. By taking the trace of this product, you get what's called a _Wilson loop_. 
 All observables are determined using Wilson loops.
 
