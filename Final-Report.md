@@ -54,7 +54,8 @@ where $\hat{\mu}$ is the unit vector and $\mu$ is the direction. $N_\mu$ is the 
 
 Links are what connect points on the lattice. Two neighboring sites $x$ and $x+a\hat{\mu}$ are connected
 by the link $U_\mu(x)\in$ SU(3). Any path $\mathcal{C}$ on the lattice can be associated with the product of 
-all the links along that path. By taking the trace of this product, you get what's called a _Wilson loop_. 
+all the links along that path. If this is a closed path, i.e. if it's a path that ends where it began,
+then by taking the trace of this product, you get what's called a _Wilson loop_. 
 All observables are determined using Wilson loops.
 
 
