@@ -42,6 +42,22 @@ As mentioned above, we are interested in learning about when nucleons such as pr
 
 ### How is the lattice defined?
 
+The lattice is a discretized version of a chunk of space-time, which is one way to allow QCD computations to be done. Like space-time, the lattice is made up of four dimensions: three are spatial and one is time. Inside the lattice, there is a finite number of points in a grid pattern separated by a finite spacing $a$. Measurements made on the lattice become more accurate as the box gets larger and $a$ gets smaller. A heuristic way to see this for pure SU(3) is as follows: the wavelength of a particle cannot be smaller than $a$ and cannot be larger than the size of the lattice. 
+
+A property unique to gluons is their ability to stick together and form particles called "glueballs". These glueballs sometimes interact with measurable quantities and can therefore affect data measured on the lattice. Higher mass/energy glueballs associated with a wavelength smaller than the lattice spacing cannot exist on the lattice and are therefore missed by it. This is also true for low mass/energy glueballs, which have wavelengths larger than the entire lattice and cannot be measured. The fact that some glueballs cannot be accommodated by the lattice but still affect observables in the continuum limit introduces systematic error that we have to account for in our calculations. The limit $a\to0$ while keeping the size of the chunk fixed is called the _continuum limit_, which eliminates the first kind of systematic error and brings our measurements closer to reality.
+
+Lattices have periodic boundary conditions, meaning that if you get to the edge of the lattice, you loop back around to the beginning of the direction you came from. This is described by the equation
+
+$x+aN_\hat{\mu}＝x,$
+
+where $\hat{\mu}$ is the unit vector and $\mu$ is the direction. $N_\mu$ is the number of sites in the $\mu$ direction. Limiting space-time into a box and making it discrete changes math in multiple ways, including turning all integrals into sums and derivatives into finite differences. One recovers the definitions of derivatives and integrals by taking the limit as $a\to0$.
+
+Links are what connect points on the lattice. Two neighboring sites $x$ and $x+a\hat{\mu}$ are connected
+by the link $U_\mu(x)\in$SU(3). Any path $\mathcal{C}$ on the lattice can be associated with the product of 
+all the links along that path. By taking the trace of this product, you get what's called a _Wilson loop_. 
+All observables are determined using Wilson loops.
+
+
 ### How will we diagnose confinement?
 
 The Polyakov loop is given on the lattice by
@@ -235,6 +251,6 @@ KE wrote the "How to speed things up?" subsection. He generated $N_\tau=12$ data
 
 EW wrote the "How to store space-time on a computer" subsection. He generated $N_\tau=8$ data.
 
-DM wrote the "what is QCD" subsection. He generated $N_\tau=6$ data.
+DM wrote the "What is QCD" and "How is the lattice defined?" subsections. He generated $N_\tau=6$ data.
 
 All authors contributed to planning the Markov chains and generating configurations. 
