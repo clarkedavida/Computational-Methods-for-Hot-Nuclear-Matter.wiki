@@ -107,6 +107,10 @@ $\langle P\rangle>0$ means deconfined
 
 ### How do I calculate a mean and error bar?
 
+The mean of a set of data can be interpreted as the average of the data. We can calculate the mean of measured value $x$, $\bar{x}$, using the following:
+
+$\bar{x}=\frac{1}{n}\sum_{i=1}^n$
+
 ### What is Markov Chain Monte Carlo?
 
 ### What is autocorrelation and how do I deal with it?
