@@ -244,9 +244,9 @@ A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He generated $N_\tau=14$ data. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" subsection.
+DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" subsection. Finally he edited this report.
 
-CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection. He generated $N_\tau=10$ data.
+CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection. He generated and analyzed $N_\tau=10$ data.
 
 KE wrote the "How to speed things up?" subsection. He generated $N_\tau=12$ data.
 
@@ -254,4 +254,4 @@ EW wrote the "How to store space-time on a computer" subsection. He generated $N
 
 DM wrote the "What is QCD" and "How is the lattice defined?" subsections. He generated $N_\tau=6$ data.
 
-All authors contributed to planning the Markov chains and generating configurations. 
+All authors contributed to planning the Markov chains.
