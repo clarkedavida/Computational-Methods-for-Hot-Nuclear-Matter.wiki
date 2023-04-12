@@ -109,7 +109,7 @@ $\langle P\rangle>0$ means deconfined
 
 The mean of a set of data can be interpreted as the average of the data. We can calculate the mean of measured value $x$, $\bar{x}$, using the following:
 
-$\bar{x}=\frac{1}{n}\sum_{i=1}^{n}x$
+$\bar{x}=\frac{1}{n}\displaystyle\sum_{n=1} ^{n} x_i$
 
 ### What is Markov Chain Monte Carlo?
 
