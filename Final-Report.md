@@ -107,9 +107,11 @@ $\langle P\rangle>0$ means deconfined
 
 ### How do I calculate a mean and error bar?
 
-The mean of a set of data can be interpreted as the average of the data. We can calculate the mean of measured value $x$, $\bar{x}$, using the following:
+The mean of a set of data can be interpreted as the average of the data. We can calculate the mean of measured value $x$ using the following:
 
-$\bar{x}=\frac{1}{n}\displaystyle\sum_{n=1} ^{n} x_i$
+$\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1} ^{n} x_i$
+
+Where $\bar{x}$ is the mean, $n$ is the number of measurements, and $x_i$ is the $i$th measurement of $x$.
 
 ### What is Markov Chain Monte Carlo?
 
