@@ -126,7 +126,21 @@ Effectively all computers use the binary system for storage of information (a ha
 
 Pointers are a means of connecting software and hardware. I understand them to be a reference made within a computer program to a piece of information stored within a computer's memory. This reference is called an address.
 
+An array is a data type, stored on a computer, that is usually a representation of a vector or matrix, which contains variables of other data types. These variables are stored at different indices, or positions, in the array, which can be referenced to access those variables.
 
+As an example, lists serve the purpose of arrays in Python. A one-dimensional list _values_ might be declared in the following way:
+`values = [14, 7, 9]`
+The index of a value corresponds to its position in the array, where 0 is the first value. Therefore, 
+`values[0]`
+represents the value at the zeroth index (first position), or 14.
+
+Arrays can be of one or more dimensions, where an index consists of multiple values corresponding to its position with respect to any dimension. There is no hard limit (at least in theory) to how many dimensions an array might have, but adding more dimensions to an array will substantially increase its size as a file and will significantly slow any operations done to it.
+
+Python supports multi-dimensional lists. A two-dimensional list _values2D_ is declared as such:
+`values2D = [[14, 7, 9], [56, 18, 4]]`
+To access a value from this array, both its position in the first and second dimension must be referenced. For example,
+`values2D[2][1]`
+represents the value at the second index in the first dimension and first index in the second, or 4.
 ### How to make new configurations?
 
 ### How to speed things up?
