@@ -123,9 +123,12 @@ Finally, we can compute error $SE$ by using the following:
 
 $SE = \frac{\bar{\sigma}}{\sqrt{n}}$
 
-In this situation, quantities that are marked with a bar ($\bar{x}$), are *estimators*. 
-
 Where $\sigma$ is the standard deviation, and $n$ is the number of measurements.
+
+In this situation, quantities that are marked with a bar ($\bar{x}$), are *estimators*. We can think of estimators in the context of the Central Limit Theorem. It states that $\bar{x}$ is drawn from a normal distribution with mean $\hat{x}$ and error $\frac{\hat{\sigma}}{\sqrt{n}}, where $\hat{x}$ and $\hat{\sigma}$ are the natural, *true* mean and standard deviation respectively.
+
+Essentially, estimators estimate their respective true values.
+
 ### What is Markov Chain Monte Carlo?
 
 ### What is autocorrelation and how do I deal with it?
