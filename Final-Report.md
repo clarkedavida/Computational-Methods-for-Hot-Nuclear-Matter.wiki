@@ -117,6 +117,13 @@ Now that we have the mean, we can compute the standard deviation. The standard d
 
 $\sigma = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2}$
 
+Where $\sigma$ is the standard deviation, $n$ is the number of measurements, $x_i$ is the $i$ th measurement of $x$, and $\bar{x} is the mean of $x$.
+
+Finally, we can compute error $SE$ by using the following:
+
+$SE = \frac{\sigma}{\sqrt{n}}
+
+Where $\sigma$ is the standard deviation, and $n$ is the number of measurements.
 ### What is Markov Chain Monte Carlo?
 
 ### What is autocorrelation and how do I deal with it?
