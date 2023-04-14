@@ -121,7 +121,7 @@ Where $\bar{\sigma}$ is the standard deviation, $n$ is the number of measurement
 
 Finally, we can compute error $SE$ by using the following:
 
-$SE = \frac{\bar\sigma}}{\sqrt{n}}$
+$SE = \frac{\bar{\sigma}}{\sqrt{n}}$
 
 In this situation, quantities that are marked with a bar ($\bar{x}$), are *estimators*. 
 
