@@ -115,7 +115,7 @@ Where $\bar{x}$ is the mean, $n$ is the number of measurements, and $x_i$ is the
 
 Now that we have the mean, we can compute the standard deviation. The standard deviation, often denoted as $\sigma$, is a measure of variability, or a measure of how spread out the data is. A higher standard deviation represents a higher spread of data. The standard deviation can be calculated using the following:
 
-$\sigma = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2$
+$\sigma = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2}$
 
 ### What is Markov Chain Monte Carlo?
 
