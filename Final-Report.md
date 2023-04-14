@@ -121,7 +121,7 @@ Where $\sigma$ is the standard deviation, $n$ is the number of measurements, $x_
 
 Finally, we can compute error $SE$ by using the following:
 
-$SE = \frac{\sigma}{\sqrt{n}}
+$SE = \frac{\sigma}{\sqrt{n}}$
 
 Where $\sigma$ is the standard deviation, and $n$ is the number of measurements.
 ### What is Markov Chain Monte Carlo?
