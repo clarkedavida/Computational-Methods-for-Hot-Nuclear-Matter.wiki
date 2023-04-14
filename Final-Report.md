@@ -115,13 +115,15 @@ Where $\bar{x}$ is the mean, $n$ is the number of measurements, and $x_i$ is the
 
 Now that we have the mean, we can compute the standard deviation. The standard deviation, often denoted as $\sigma$, is a measure of variability, or a measure of how spread out the data is. A higher standard deviation represents a higher spread of data. The standard deviation can be calculated using the following:
 
-$\sigma = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2}$
+$\bar{\sigma} = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2}$
 
-Where $\sigma$ is the standard deviation, $n$ is the number of measurements, $x_i$ is the $i$ th measurement of $x$, and $\bar{x}$ is the mean of $x$.
+Where $\bar{\sigma}$ is the standard deviation, $n$ is the number of measurements, $x_i$ is the $i$ th measurement of $x$, and $\bar{x}$ is the mean of $x$.
 
 Finally, we can compute error $SE$ by using the following:
 
-$SE = \frac{\sigma}{\sqrt{n}}$
+$SE = \frac{\bar\sigma}}{\sqrt{n}}$
+
+In this situation, quantities that are marked with a bar ($\bar{x}$), are *estimators*. 
 
 Where $\sigma$ is the standard deviation, and $n$ is the number of measurements.
 ### What is Markov Chain Monte Carlo?
