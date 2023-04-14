@@ -109,7 +109,7 @@ $\langle P\rangle>0$ means deconfined
 
 The mean of a set of data can be interpreted as the average of the data. We can calculate the mean of measured value $x$ using the following:
 
-$\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1} ^{n} x_i$
+$\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1} ^{n} x_i}$
 
 Where $\bar{x}$ is the mean, $n$ is the number of measurements, and $x_i$ is the $i$ th measurement of $x$.
 
