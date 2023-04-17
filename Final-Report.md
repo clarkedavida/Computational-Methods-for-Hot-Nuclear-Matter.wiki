@@ -241,6 +241,8 @@ The following table gives all configurations used in our study.
 
 ## Results: deconfinement temperature
 
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/b556f568b41f7f0931289c6f2ff7d02160502775/allPloop.pdf)
+
 ## Summary
 
 ## Acknowledgements
