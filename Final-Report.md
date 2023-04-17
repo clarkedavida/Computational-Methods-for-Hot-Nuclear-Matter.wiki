@@ -165,8 +165,7 @@ To access a value from this array, both its position in the first and second dim
 `values2D[1][2]`
 
 returns 4.
-
-In general, when using Python, the `numpy` library is essential when working with lists, as it allows them to function more like arrays do in other languages.
+In general, when using Python, the `numpy` library is essential when working with lists, as it significantly speeds up operations on arrays.
 
 Space-time coordinates can be represented as a value in a four-dimensional array; three dimensions are dedicated to space and one to time.
  
@@ -191,6 +190,8 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 ### What software did we use?
 
 ### How many configurations were made?
+
+The following table gives all configurations used in our study.
 
 | $N_\tau$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
 |---        |---       |---       |---             |
@@ -297,7 +298,7 @@ DAC led the project and is an author of the SIMULATeQCD code. He generated and a
 
 CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection. He generated and analyzed $N_\tau=10$ data. Finally he helped design and implement a python method to find inflection points.
 
-KE wrote the "How to speed things up?" subsection. He generated and analyzed $N_\tau=12$ data.
+KE wrote the "How to speed things up?" and "How to calculate a mean and error bar" subsections. He generated and analyzed $N_\tau=12$ data.
 
 EW wrote the "How to store space-time on a computer" subsection. He generated and analyzed $N_\tau=8$ data.
 
