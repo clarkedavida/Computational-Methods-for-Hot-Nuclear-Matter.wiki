@@ -108,7 +108,7 @@ $\langle P\rangle>0$ means deconfined
 
 ### How do I calculate a mean and error bar?
 
-Consider $n$ measurements of the measurable quantity $x$. From this size-$n$ sample, we would like to estimate the true value of $x$, which we will denote $\hat{x}$. The mean $\bar{x}$ is an _estimator_ for this true value $\hat{x}$, and it can be interpreted as the average of the sample. Essentially, estimators estimate their respective true values. We can estimate the mean of our sample using
+Consider $n$ measurements of the measurable quantity $x$. From this size $n$ sample, we would like to estimate the true value of $x$, which we will denote $\hat{x}$. The mean $\bar{x}$ is an _estimator_ for this true value $\hat{x}$, and it can be interpreted as the average of the sample. Essentially, estimators estimate their respective true values. We can estimate the mean of our sample using
 
 $\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1}^{n} x_i$,
 
