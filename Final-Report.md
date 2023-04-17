@@ -107,11 +107,11 @@ $\langle P\rangle>0$ means deconfined
 
 ### How do I calculate a mean and error bar?
 
-The mean of a set of data can be interpreted as the average of the data. We can calculate the mean of measured value $x$ using the following:
+Consider $n$ measurements of the measurable quantity $x$. From this size-$n$ sample, we would like to estimate the true value of $x$, which we will denote $\hat{x}$. The mean $\bar{x}$ is an _estimator_ for this true value $\hat{x}$, and it can be interpreted as the average of the sample. We can calculate the mean of our sample using
 
-$\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1} ^{n} x_i$
+$\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1}^{n} x_i$,
 
-Where $\bar{x}$ is the mean, $n$ is the number of measurements, and $x_i$ is the $i$ th measurement of $x$.
+where $x_i$ is the $i^{th}$ measurement of $x$.
 
 Now that we have the mean, we can compute the standard deviation. The standard deviation, often denoted as $\sigma$, is a measure of variability, or a measure of how spread out the data is. A higher standard deviation represents a higher spread of data. The unbiased standard deviation can be calculated using the following:
 
