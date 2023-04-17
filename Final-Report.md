@@ -4,7 +4,7 @@
 
 **Institution:** University of Utah
 
-**Abstract:**
+**Abstract:** Bound states of quarks, the hadrons, are held together by the strong interaction at ordinary temperatures and densities. At extremely high temperatures and/or chemical densities, for instance at the center of neutron stars and in the early universe, hadrons will dissociate into their constituents, quarks and gluons, passing into a quark-gluon plasma (QGP) phase. In this project, a group of first-year undergraduates led by a postdoc work at zero chemical potential and estimate the temperature at which this dissociation occurs. To simplify the calculation and save computing time, we work in the limit of infinitely heavy quarks, which is called pure SU(3). In this limit, this dissociation phenomenon is known as deconfinement, and the deconfinement temperature is denoted $T_d$. Ultimately we find $T_d=319.61(74)$ [MeV], which is about 2% higher than the known literature value. The discrepancy may be due to poor control over the continuum extrapolation or finite volume effects.
 
 ## Introduction: general
 
@@ -14,7 +14,7 @@ Quantum Chromodynamics (QCD) is the theoretical framework of not only the intera
 
 The nucleus of an atom is made up of protons and neutrons. These protons and neutrons are made of different kinds of quarks respectively. The proton is made of two up quarks and one down quark, and the neutron is made of two down quarks and one up quark. Up and down are two different types or “species” of quarks that have different electric charges. These charges are what cause protons and neutrons to have respective charges of 1 and 0. The strong force is the force that not only binds quarks to make protons and neutrons, but also holds protons and neutrons together in the nucleus, and it occurs because of interactions/exchanges of gluons. 
 
-A gluon is the elementary particle that makes the strong force possible as it is what binds quarks together to form hadrons (particles made up of two or more quarks) and keeps nuclei together. Heuristically, one can think of this particle as a spring holding hadrons together. It is like a spring in the following sense: the farther two strongly-interacting particles get from each other, the stronger the interaction becomes and the more energy is required to separate them further. The interaction strength is parameterized by a quantity called the _coupling_; conventionally it is indicated with the letter $g$, with $g\ll1$ indicating _weak coupling_ or small interaction strength and $g\gg1$ indicating _strong coupling_ or large strength.
+A gluon is the elementary particle that makes the strong force possible as it is what binds quarks together to form _hadrons_ (particles made up of two or more quarks) and keeps nucleons together. Heuristically, one can think of this particle as a spring holding hadrons and their constituents together. It is like a spring in the following sense: the farther two strongly-interacting particles get from each other, the stronger the interaction becomes and the more energy is required to separate them further. The interaction strength is parameterized by a quantity called the _coupling_; conventionally it is indicated with the letter $g$, with $g\ll1$ indicating _weak coupling_ or small interaction strength and $g\gg1$ indicating _strong coupling_ or large strength.
 
 
 ### What are phase transitions?
@@ -138,13 +138,13 @@ Another way of stating the Central Limit Theorem is that $\bar{x}$ is drawn from
 Effectively all computers use the binary system for storage of information (a handful of ternary computers have existed historically). In essence, binary numbers can be represented as a 1 or a 0, and different structures created by arrangements of either of those states can represent different information. The transistor is the modern method for storing these states physically and is therefore a fundamental component of modern computing. 
 
 
-Pointers are a means of connecting software and hardware. I understand them to be a reference made within a computer program to a piece of information stored within a computer's memory. This reference is called an address.
+_Pointers_ are a means of connecting software and hardware. Pointers store a reference to a piece of information located within a computer's memory. This reference is called an _address_.
 
 
-An array is a data type, stored on a computer, that is usually a representation of a vector or matrix, which contains variables of other data types. These variables are stored at different indices (which are pointers), or positions, in the array, which can be referenced to access those variables. 
+An array is a data type, stored on a computer, that is usually a representation of a vector or matrix, where each element is of some other data types. These elements are stored at different indices (which are pointers), or positions, in the array, which can be referenced to access those elements in memory. 
 
 
-As an example, lists serve the purpose of arrays in Python. A one-dimensional list _values_ might be declared in the following way:
+As an example, lists serve the purpose of arrays in Python. A one-dimensional list `values` might be declared in the following way:
 
 `values = [14, 7, 9]`
 
@@ -155,21 +155,21 @@ The index of a value corresponds to its position in the array, where 0 is the fi
 represents the value at the zeroth index (first position), or 14.
 
 
-Arrays can be of one or more dimensions, where an index consists of multiple values corresponding to its position with respect to any dimension. There is no hard limit (at least in theory) to how many dimensions an array might have, but adding more dimensions to an array will substantially increase its size as a file and will significantly slow any operations done to it.
-
-Python supports multi-dimensional lists. A two-dimensional list _values2D_ is declared as such:
+Arrays can be of one or more dimension, where an index consists of multiple values corresponding to its position with respect to any dimension. There is no hard limit (at least in theory) to how many dimensions an array might have, but adding more dimensions to an array will substantially increase its size in memory and will significantly slow any operations done to it.
+Python supports multi-dimensional lists. A two-dimensional list `values2D` is declared as such:
 
 `values2D = [[14, 7, 9], [56, 18, 4]]`
 
 To access a value from this array, both its position in the first and second dimension must be referenced. For example,
 
-`values2D[2][1]`
+`values2D[1][2]`
 
-represents the value at the second index in the first dimension and first index in the second, or 4.
+returns 4.
 
-In general, when using Python, the _numpy_ library is essential when working with lists, as it allows them to function more like arrays do in other languages.
+In general, when using Python, the `numpy` library is essential when working with lists, as it allows them to function more like arrays do in other languages.
 
-Space-time coordinates can be represented as a value in a four-dimensional array; three dimensions are dedicated to space and one to time. 
+Space-time coordinates can be represented as a value in a four-dimensional array; three dimensions are dedicated to space and one to time.
+ 
 ### How to make new configurations?
 
 ### How to speed things up?
@@ -293,7 +293,7 @@ A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data. He also wrote the first paragraph of the "Introduction: lattice" section and the "How will we diagnose deconfinement" subsection. Finally he edited this report.
+DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data. He also wrote the abstract, the first paragraph of the "Introduction: lattice" section, and the "How will we diagnose deconfinement" subsection. Finally he edited this report.
 
 CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection. He generated and analyzed $N_\tau=10$ data. Finally he helped design and implement a python method to find inflection points.
 
