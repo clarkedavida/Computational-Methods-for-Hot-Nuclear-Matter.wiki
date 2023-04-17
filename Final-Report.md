@@ -191,7 +191,9 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 
 ### How many configurations were made?
 
-The following table gives all configurations used in our study.
+The following table gives all configurations used in our study. Each author took charge of one $N_\tau$ value and tried
+to generate 1000 configurations on University of Utah's Center for High Performance Computing. The $N_\tau=14$ data hit
+a one day time limit. Results for this $N_\tau$ were found to be statistically robust enough not to require further generation.
 
 | $N_\tau$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
 |---        |---       |---       |---             |
@@ -236,12 +238,47 @@ The following table gives all configurations used in our study.
 |           | 6.529    | 349      | 719            |
 |           | 6.773    | 478      | 701            |
                                                        
-### How do we know our data are robust?
+### How do we compute errors?
+
+As discussed above, we compute the error in $\langle |P|\rangle$ at each temperature using the standard error.
+Errors in $\langle |P|\rangle$ propagate into estimates for $T_c(N_\tau)$ in a highly nontrivial way, which
+makes error propagation not viable. To compute an error on $T_c(N_\tau)$, we therefore employ bootstrap resampling.
+We use 300 bootstrap samples per $N_\tau$.
 
 
 ## Results: deconfinement temperature
 
-![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/b556f568b41f7f0931289c6f2ff7d02160502775/allPloop.pdf)
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/allPloop.png)
+
+In the above figure we show $\langle |P|\rangle$ as a function of $T$. Since we work in a finite volume, there will be no sharp jump in
+$\langle |P|\rangle$. Instead, we estimate $T_d(N_\tau)$ by the inflection point. The inflection point is found by doing a natural cubic spline fit,
+then calculating the first $T$-derivative. The location of the maximum of the $T$-derivative yields the inflection point. Vertical bands
+indicate the estimated inflection point location along with its statistical error. The results are summarized in the table below. Errors are in the least significant digit, given in parentheses.
+
+| $N_\tau$  | $T_d(N_\tau)$ [MeV] |
+|---        |---       |  
+| 6  | 312.9(1.7)  |
+| 8  | 314.8(1.3)  |   
+| 10 | 315.6(1.6)  | 
+| 12 | 316.9(2.3)  |  
+| 14 | 318.50(54) |
+
+
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/contExtrap.png)
+
+Next we attempt to find the continuum-limit value of $T_d\equiv T_d(N_\tau=\infty)$. We use a two-parameter fit of the form
+
+$T_d(N_\tau) = T_d + \frac{A}{N_\tau^2}$
+
+with fit parameters $T_d$ and $A$. Such a fit yields $T_d=319.61(74)$ [MeV] with $\chi^2/{\rm d.o.f.}=0.458$. This corresponds
+to $T_c r_0=0.7592(18)$, which is to be compared with $T_c r_0=0.7457(45)$ from Ref. [[8]](#8). We find a statistically
+significantly larger value by about 2%.
+
+In this study, we were not able to carry out a systematic analysis of error due to the finite box size, which was mentioned in the
+introduction. Most likely, the shift is due to our choice of $N_\tau$, which is not very deep into the continuum limit. By contrast,
+The authors in Ref. [[8]](#8) reach up to $N_\tau=22$. It may happen that roughly linear slope we see in our continuum limit extrapolation
+softens deeper into the continuum, bringing down our estimate slightly. Further calculations by us over the summer at higher
+$N_\tau$ may be desirable to clarify that point.
 
 ## Summary
 
@@ -294,9 +331,13 @@ L. D. McLerran and B. Svetitsky. "Quark liberation at high temperature:
 A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 1981.
 
+<a id="8">[8]</a> 
+A. Francis et al. "Critical point and scale setting in SU(3) plasma: An update", Phys. Rev. D, 91(9):096002,
+2015.
+
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data. He also wrote the abstract, the first paragraph of the "Introduction: lattice" section, and the "How will we diagnose deconfinement" subsection. Finally he edited this report.
+DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data. He also wrote the abstract, the first paragraph of the "Introduction: lattice" section, the "How will we diagnose deconfinement" subsection, and the "Results" section. Finally he edited this report.
 
 CR wrote the "What are phase transitions" subsection and contributed to the "How will we diagnose deconfinement" subsection. He generated and analyzed $N_\tau=10$ data. Finally he helped design and implement a python method to find inflection points.
 
