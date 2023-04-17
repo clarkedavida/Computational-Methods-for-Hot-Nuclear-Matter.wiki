@@ -63,14 +63,15 @@ All observables are determined using Wilson loops.
 
 The Polyakov loop is given on the lattice by
 
-$P_{\vec{x}}\equiv\frac{1}{3}{\rm tr}\prod_\tau U_4(\vec{x},\tau),$
+$P_{\vec{x}}\equiv\frac{1}{3}{\rm tr}\displaystyle\prod_{\tau=0}^{N_\tau-1} U_4(\vec{x},\tau),$
 
 i.e. the Polyakov loop at a spatial site $\vec{x}$ is the product over all links starting at $\vec{x}$ pointing in the time direction. Since, as discussed above, the lattice has periodic BCs, this product closes on itself at the boundary, and hence is a loop. Heuristically, the Polyakov loop represents an infinitely heavy quark at the spatial site $\vec{x}$.
 For the purpose of probing confinement, it
 is convenient to define the spatial average of the Polyakov loop,
 
-$P\equiv\frac{1}{N_s^3}\sum_{\vec{x}}P_{\vec{x}}.$
+$P\equiv\frac{1}{N_s^3}\displaystyle\sum_{\vec{x}}P_{\vec{x}}.$
 
+The summation is understood to run over all $N_s^3$ spatial sites in the spatial volume.
 The Polyakov loop relates to $F_{q\bar{q}}$,
 the free energy of an infinitely heavy quark-antiquark pair in
 at temperature $T$ by [[6]](#6), [[7]](#7)
@@ -107,27 +108,23 @@ $\langle P\rangle>0$ means deconfined
 
 ### How do I calculate a mean and error bar?
 
-Consider $n$ measurements of the measurable quantity $x$. From this size-$n$ sample, we would like to estimate the true value of $x$, which we will denote $\hat{x}$. The mean $\bar{x}$ is an _estimator_ for this true value $\hat{x}$, and it can be interpreted as the average of the sample. We can calculate the mean of our sample using
+Consider $n$ measurements of the measurable quantity $x$. From this size-$n$ sample, we would like to estimate the true value of $x$, which we will denote $\hat{x}$. The mean $\bar{x}$ is an _estimator_ for this true value $\hat{x}$, and it can be interpreted as the average of the sample. Essentially, estimators estimate their respective true values. We can estimate the mean of our sample using
 
 $\bar{x}=\frac{1}{n}\displaystyle\sum_{i=1}^{n} x_i$,
 
 where $x_i$ is the $i^{th}$ measurement of $x$.
 
-Now that we have the mean, we can compute the standard deviation. The standard deviation, often denoted as $\sigma$, is a measure of variability, or a measure of how spread out the data is. A higher standard deviation represents a higher spread of data. The unbiased standard deviation can be calculated using the following:
+Now that we have the mean, we can compute the standard deviation. The standard deviation, often denoted as $\hat\sigma$, is a measure of variability, or a measure of how spread out the data is. A higher standard deviation represents a higher spread of data. An unbiased estimator for the standard deviation is:
 
-$\bar{\sigma} = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2}$
+$\bar{\sigma} = \sqrt{\frac{1}{n-1}\displaystyle\sum_{i=1} ^{n} (x_i - \bar{x})^2}.$
 
-Where $\bar{\sigma}$ is the standard deviation, $n$ is the number of measurements, $x_i$ is the $i$ th measurement of $x$, and $\bar{x}$ is the mean of $x$.
+Finally, we can estimate the error $SE$ by using the following:
 
-Finally, we can compute error $SE$ by using the following:
+$SE = \frac{\bar{\sigma}}{\sqrt{n}}.$
 
-$SE = \frac{\bar{\sigma}}{\sqrt{n}}$
+The standard error estimates the error in the mean $\bar{x}$. As long as the measurements $x_i$ are drawn from a distribution with finite variance, i.e. as long as $\hat\sigma<\infty$, then for sufficiently many measurements, we are guaranteed by the Central Limit Theorem that $\hat{x}\in[\bar{x}-SE,\bar{x}+SE]$ about 68% of the time.
+Another way of stating the Central Limit Theorem is that $\bar{x}$ is drawn from a normal distribution with mean $\hat{x}$ and standard deviation $\frac{\hat{\sigma}}{\sqrt{n}}$.
 
-Where $\sigma$ is the standard deviation, and $n$ is the number of measurements.
-
-In this situation, quantities that are marked with a bar ($\bar{x}$), are *estimators*. We can think of estimators in the context of the Central Limit Theorem. It states that $\bar{x}$ is drawn from a normal distribution with mean $\hat{x}$ and error $\frac{\hat{\sigma}}{\sqrt{n}}$, where $\hat{x}$ and $\hat{\sigma}$ are the natural, *true* mean and standard deviation respectively.
-
-Essentially, estimators estimate their respective true values.
 
 ### What is Markov Chain Monte Carlo?
 
@@ -237,7 +234,7 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 |           | 6.480    | 327      | 868            |
 |           | 6.529    | 349      | 719            |
 |           | 6.773    | 478      | 701            |
-~                                                       
+                                                       
 ### How do we know our data are robust?
 
 
