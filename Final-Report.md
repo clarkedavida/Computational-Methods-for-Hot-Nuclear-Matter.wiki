@@ -167,7 +167,7 @@ To access a value from this array, both its position in the first and second dim
 returns 4.
 In general, when using Python, the `numpy` library is essential when working with lists, as it significantly speeds up operations on arrays.
 
-An _n+1_ th dimensional array can store matrices _n_-dimensional matrices as individual data points. For the purposes of this project, we used an array where individual elements are SU(3) matrices, which are 2-D 3x3 structures. Therefore, we can organize these SU(3) matrices into a 3-dimensional array of matrices.
+An $n+1^{th}$ dimensional array can store matrices _n_-dimensional matrices as individual data points. For the purposes of this project, we used an array where individual elements are SU(3) matrices, which are 2-D 3x3 structures. Therefore, we can organize these SU(3) matrices into a 3-dimensional array of matrices.
 
 Space-time coordinates can be represented as a value in a four-dimensional array; three dimensions are dedicated to space and one to time.
  
