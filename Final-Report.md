@@ -156,7 +156,7 @@ represents the value at the zeroth index (first position), or 14. The index of a
 
 $index = x + N_s * y + N_s^{2} * z + N_s^{3} * t$
 
-where $N_s$ is the number of values in a spatial direction and is raised to the (number of dimensions) - 1 power. 
+where $N_s$ is the number of values in a spatial direction and its largest value is raised to the (number of dimensions) - 1 power. 
 
 
 Arrays can be of one or more dimension, where an index consists of multiple values corresponding to its position with respect to any dimension. There is no hard limit (at least in theory) to how many dimensions an array might have, but adding more dimensions to an array will substantially increase its size in memory and will significantly slow any operations done to it.
