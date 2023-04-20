@@ -152,7 +152,7 @@ The index of a value corresponds to its position in the array, where 0 is the fi
 
 `values[0]`
 
-represents the value at the zeroth index (first position), or 14.
+represents the value at the zeroth index (first position), or 14. To index a value to is access its location in hardware.
 
 
 Arrays can be of one or more dimension, where an index consists of multiple values corresponding to its position with respect to any dimension. There is no hard limit (at least in theory) to how many dimensions an array might have, but adding more dimensions to an array will substantially increase its size in memory and will significantly slow any operations done to it.
@@ -166,6 +166,8 @@ To access a value from this array, both its position in the first and second dim
 
 returns 4.
 In general, when using Python, the `numpy` library is essential when working with lists, as it significantly speeds up operations on arrays.
+
+An _n+1_th dimensional array can store matrices _n_-dimensional matrices as individual data points. For the purposes of this project, we used an array where individual elements are SU(3) matrices, which are 2-D 3x3 structures. Therefore, we can organize these SU(3) matrices into a 3-dimensional array of matrices.
 
 Space-time coordinates can be represented as a value in a four-dimensional array; three dimensions are dedicated to space and one to time.
  
