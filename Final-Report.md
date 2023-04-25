@@ -1,6 +1,6 @@
 # Undergraduate project: Determination of $T_d$ in pure SU(3) LGT
 
-**Authors:** D. A. Clarke, Kai Ebira, Daeton McClure, Coleman Rohde, Ed Wright.
+**Authors:** [D. A. Clarke](https://github.com/clarkedavida), [Kai Ebira](https://github.com/kaiebira), [Daeton McClure](https://github.com/DaetonM), [Coleman Rohde](https://github.com/rohdog2003), [Ed Wright](https://github.com/edWright177).
 
 **Institution:** University of Utah
 
@@ -291,7 +291,7 @@ $N_\tau$ may be desirable to clarify that point.
 ## Acknowledgements
 
 We would like to thank the folks organizing the Science Research Initiative (SRI) for managing that framework, without which this project would not exist. DAC is especially grateful for their support, patience, and encouragement.
-DAC would also like to thank Carleton DeTar for letting him know about the SRI opportunity and for being a knowledgeable and empathetic mentor and friend.
+DAC would also like to thank his buddy [Grant Curell](https://github.com/grantcurell) for delivering an informative and fun lecture about ChatGPT, and [Carleton DeTar](https://github.com/detar) for letting DAC know about the SRI opportunity and for being a knowledgeable and empathetic mentor and friend.
 
 The support and resources from the Center for High Performance Computing at the University of Utah are gratefully acknowledged.
 
