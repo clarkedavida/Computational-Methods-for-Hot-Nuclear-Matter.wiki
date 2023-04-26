@@ -216,6 +216,7 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 To generate configurations and measure Polyakov loops, we used [SIMULATeQCD](https://github.com/LatticeQCD/SIMULATeQCD).
 Each student computed averages and unbiased error bars using self-written Python scripts.
 Spline interpolations and bootstrapping were done using the [AnalysisToolbox](https://github.com/LatticeQCD/AnalysisToolbox).
+In particular, we implemented there an option for natural spline fitting for this project.
 
 ### How many configurations were made?
 
