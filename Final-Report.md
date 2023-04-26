@@ -70,6 +70,12 @@ all the links along that path. If this is a closed path, i.e. if it's a path tha
 then by taking the trace of this product, you get what's called a _Wilson loop_. 
 All observables are determined using Wilson loops.
 
+One can interpret our box as either a 4-$d$ space-time box at zero temperature, or a 3-$d$ box with temperature
+
+$ T = 1/aN_\tau. $
+
+We will use this latter interpretation for this project.
+
 
 ### How will we diagnose confinement?
 
@@ -207,11 +213,16 @@ where $T_s$ and $T_p$ represent the time required for a task done by a computer 
 
 ### What software did we use?
 
+To generate configurations and measure Polyakov loops, we used [SIMULATeQCD](https://github.com/LatticeQCD/SIMULATeQCD).
+Each student computed averages and unbiased error bars using self-written Python scripts.
+Spline interpolations and bootstrapping were done using the [AnalysisToolbox](https://github.com/LatticeQCD/AnalysisToolbox).
+
 ### How many configurations were made?
 
 The following table gives all configurations used in our study. Each author took charge of one $N_\tau$ value and tried
 to generate 1000 configurations on University of Utah's Center for High Performance Computing. The $N_\tau=14$ data hit
 a one day time limit. Results for this $N_\tau$ were found to be statistically robust enough not to require further generation.
+Temperatures are obtained from $\beta=6/g^2$ and $N_\tau$ by using the Sommer scale $r_0$ to set the scale [[8]](#8)[[9]](#9).
 
 | $N_\tau$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
 |---        |---       |---       |---             |
@@ -261,7 +272,8 @@ a one day time limit. Results for this $N_\tau$ were found to be statistically r
 As discussed above, we compute the error in $\langle |P|\rangle$ at each temperature using the standard error.
 Errors in $\langle |P|\rangle$ propagate into estimates for $T_c(N_\tau)$ in a highly nontrivial way, which
 makes error propagation not viable. To compute an error on $T_c(N_\tau)$, we therefore employ bootstrap resampling.
-We use 300 bootstrap samples per $N_\tau$.
+In our strategy, we resample by drawing values for $\langle |P|\rangle$ from a normal distribution with mean 
+and error given by their corresponding estimators. We use 300 bootstrap samples per $N_\tau$.
 
 
 ## Results: deconfinement temperature
@@ -289,12 +301,12 @@ Next we attempt to find the continuum-limit value of $T_d\equiv T_d(N_\tau=\inft
 $T_d(N_\tau) = T_d + \frac{A}{N_\tau^2}$
 
 with fit parameters $T_d$ and $A$. Such a fit yields $T_d=319.61(74)$ [MeV] with $\chi^2/{\rm d.o.f.}=0.458$. This corresponds
-to $T_c r_0=0.7592(18)$, which is to be compared with $T_c r_0=0.7457(45)$ from Ref. [[8]](#8). We find a statistically
+to $T_c r_0=0.7592(18)$, which is to be compared with $T_c r_0=0.7457(45)$ from Ref. [[10]](#10). We find a statistically
 significantly larger value by about 2%.
 
 In this study, we were not able to carry out a systematic analysis of error due to the finite box size, which was mentioned in the
 introduction. Most likely, the shift is due to our choice of $N_\tau$, which is not very deep into the continuum limit. By contrast,
-The authors in Ref. [[8]](#8) reach up to $N_\tau=22$. It may happen that roughly linear slope we see in our continuum limit extrapolation
+The authors in Ref. [[10]](#10) reach up to $N_\tau=22$. It may happen that roughly linear slope we see in our continuum limit extrapolation
 softens deeper into the continuum, bringing down our estimate slightly. Further calculations by us over the summer at higher
 $N_\tau$ may be desirable to clarify that point.
 
@@ -350,6 +362,15 @@ A Monte Carlo study of SU(2) gauge theory", Phys. Rev. D, 24(2):450–460,
 1981.
 
 <a id="8">[8]</a> 
+R. Sommer. "A new way to set the energy scale in lattice gauge theories and its 
+application to the static force and $\alpha_s$ in SU(2) Yang—Mills theory",
+Nucl. Phys. B 411:839-854, 1994.
+
+<a id="9">[9]</a> 
+HotQCD Collaboration. "Equation of state in (2+1)-flavor QCD",
+Phys. Rev. D 90:094503, 2014.
+
+<a id="10">[10]</a> 
 A. Francis et al. "Critical point and scale setting in SU(3) plasma: An update", Phys. Rev. D, 91(9):096002,
 2015.
 
