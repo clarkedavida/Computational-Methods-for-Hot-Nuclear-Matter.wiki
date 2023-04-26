@@ -32,6 +32,18 @@ Besides indicating phases, order parameters can be used to classify phase transi
 In this report, we will study the QCD phase transition when the quark masses are infinite, a simplification sometimes called _pure SU(3)_. 
 The transition from a hadron gas to a quark-gluon plasma in pure SU(3), which we discuss in the next section, is also a first-order phase transition [[2]](#2).
 
+### What is SU(3)?
+
+SU(3) is an important group for understanding strong interactions. A _group_ $G$ is defined by the elements of a set, equipped with an operation that satisfies some properties. For $G$ to be a group, it needs to be closed under the operation, there needs to exist an identity, and there needs to exist an inverse. Some examples of groups are multiplication over all real numbers (excluding zero) and addition over all integers. 
+
+SU(3) can be represented as a bunch of matrices, and its group operation can be represented as matrix multiplication.
+The "S" in SU(3) means "special", which is a shorthand way to say the determinant of each element is 1. The "U" stands for "unitary", which means that the transpose, complex conjugate matrix of a group element $U$ is its inverse, i.e. multiplying the conjugate transpose matrix by the original matrix should give you the identity matrix. We write this as $U^\dagger=U^{-1}$. The 3 in SU(3) stands for the number of "colors" in the group. This value can be increased or decreased, but 3 is the value needed for real-world strong interactions. 
+
+Color charge is another kind of charge besides electric charge. Not all particles have color charge, but quarks and gluons do. A color can cancel with its anticolor. When you have 3 colors, which we call "red", "green", and "blue", they add together to make "white", which means they have zero color charge. Composite
+particles made of quarks and gluons should have zero total color charge.
+One way to see that the color group must be SU(3) and not e.g. SU(2), is as follows: With SU(2) you will end up with a nonzero value for the total color charge in things like protons and neutrons.
+
+All of this matters because every particle is completely indistinguishable from another of its kind (with the same spin). This applies to gluons in the same way, so every gluon with the same color charge and spin are identical. This is because they are all manifestations of an everpresent _gluon field_, which exists at all points in space and time. At each point in space and time, there is an SU(3) matrix representing this field, which is why SU(3) is so important for our simulations.
 
 ### What is the deconfinement transition?
 
@@ -351,6 +363,6 @@ KE wrote the "How to speed things up?" and "How to calculate a mean and error ba
 
 EW wrote the "How to store space-time on a computer" subsection. He generated and analyzed $N_\tau=8$ data.
 
-DM wrote the "What is QCD" and "How is the lattice defined?" subsections. He generated and analyzed $N_\tau=6$ data.
+DM wrote the "What is QCD", "What is SU(3)", and the "How is the lattice defined?" subsections. He generated and analyzed $N_\tau=6$ data.
 
 All authors contributed to planning the Markov chains.
