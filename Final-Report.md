@@ -271,8 +271,6 @@ In general, when using Python, the `numpy` library is essential when working wit
 An $(n+1)^{th}$-dimensional array can store matrices _n_-dimensional matrices as individual data points. For the purposes of this project, we used an array where individual elements are SU(3) matrices, which are 2-D 3x3 structures. Therefore, we can organize these SU(3) matrices into a 3-dimensional array of matrices.
 
 Space-time coordinates can be represented as a value in a four-dimensional array; three dimensions are dedicated to space and one to time.
- 
-### How to make new configurations?
 
 ### How to speed things up?
 
@@ -392,6 +390,12 @@ $N_\tau$ may be desirable to clarify that point.
 
 ## Summary
 
+A group of undergraduates learned enough basic software development, code management, and statistics to generate pure SU(3) configurations.
+The Polyakov loop was measured on these configurations, and using the AnalysisToolbox along with software we designed, we were able
+to estimate the pure SU(3) deconfinement temperature $T_d$. After a continuum limit extrapolation, we find a value that is about 
+2% away from the literature result--not bad for our first try! Over the summer, we may try to extract other observables, design new 
+data analysis tools, or push our results closer to the continuum limit.
+
 ## Acknowledgements
 
 We would like to thank the folks organizing the Science Research Initiative (SRI) for managing that framework, without which this project would not exist. DAC is especially grateful for their support, patience, and encouragement.
@@ -459,7 +463,7 @@ A. Francis et al. "Critical point and scale setting in SU(3) plasma: An update",
 
 ## Author contributions
 
-DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data and produced the figures. He also wrote the abstract, the first paragraph of the "Introduction: lattice" section, the "How will we diagnose deconfinement" subsection, and the "Results" section. Finally he edited this report.
+DAC led the project and is an author of the SIMULATeQCD code. He generated and analyzed $N_\tau=14$ data and produced the figures. He also wrote the abstract, the first paragraph of the "Introduction: lattice" section, the "How will we diagnose deconfinement" subsection, and the "Results" and "Summary" sections. Finally he edited this report.
 
 KE wrote the "How to speed things up?" and "How to calculate a mean and error bar" subsections. He generated and analyzed $N_\tau=12$ data.
 
