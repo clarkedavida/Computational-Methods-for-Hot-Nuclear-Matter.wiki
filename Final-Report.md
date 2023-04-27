@@ -146,6 +146,18 @@ Another way of stating the Central Limit Theorem is that $\bar{x}$ is drawn from
 
 ### What is Markov Chain Monte Carlo?
 
+A Markov chain fulfills the Markov property for all times $n$
+
+$P(X_{n+1}=j|X_n=i_n,...,X_0=i_0)=P(X_{n+1}=j,X_n=i_n),$
+
+i.e. the probability to go from one state to the next is independent of previous states. If the transition probabilities are independent of time
+ 
+$P(X_{n+1}=j,X_n=i_n)=P(j|i)$
+
+then the Markov chain is a _homogeneous_ Markov chain (HMC). For a HMC with a countable _state space_ $E$, which is the set of all states a random variable $X_{n}$ in a Markov chain can be in, one can construct a transition matrix (aka a stochastic matrix) $P:p_{ji}=P(j|i)$ that encodes the transition probabilities from one state $i$ to the next $j$. Because the probability one state goes to any other state (including itself) is 1, the sum of the columns of the transition matrix must equal 1. The Markov chain itself is the series of random variables evolving through time 
+
+$X_0 \to X_1 \to ... \to X_{n-1} \to X_n$.
+
 ### What is autocorrelation and how do I deal with it?
 
 
