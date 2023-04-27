@@ -72,7 +72,7 @@ All observables are determined using Wilson loops.
 
 One can interpret our box as either a 4-$d$ space-time box at zero temperature, or a 3-$d$ box with temperature
 
-$ T = 1/aN_\tau. $
+$T = 1/aN_\tau.$
 
 We will use this latter interpretation for this project.
 
@@ -183,16 +183,16 @@ the space-time box, and consequently, it is not possible to say what e.g. the to
 What one does know is the _probability_ of finding a particular space-time configuration. This allows one to predict the 
 _expected value_ of the energy $\langle S\rangle$ via
 
-$ \langle S\rangle = \int dP(C) S(C), $
+$\langle S\rangle = \int dP(C) S(C),$
 
 i.e. we add up all the possible energies $S(C)$ weighted by the probability $dP(C)$ that one finds the configuration $C$.
 
 It turns out that the above integral is too hard to do by hand and also too hard to do numerically in a direct fashion.
-Instead, we estimate $ \langle S\rangle $ as follows:
+Instead, we estimate $\langle S\rangle$ as follows:
 We randomly produce a large number of SU(3) configurations. The configurations should be drawn according to the probability
 distribution $dP$. Then
 
-$ \langle S_G\rangle \approx \bar{S}_G = \frac{1}{n}\sum_{i=1}^n S_i.
+$\langle S_G\rangle \approx \bar{S}_G = \frac{1}{n}\sum_{i=1}^n S_i.$
 
 This is why MCMC is important: It gives us a way to make a collection of SU(3) configurations that were drawn according to $dP$.
 
@@ -242,7 +242,7 @@ The index of a value corresponds to its position in the array, where 0 is the fi
 
 represents the value at the zeroth index (first position), or 14. The index of a value in a 4-Dimensional array of dimensions x, y, x, and t can  be represented as 
 
-$index = x + N_s * y + N_s^{2} * z + N_s^{3} * t$
+${\rm index} = x + N_s * y + N_s^{2} * z + N_s^{3} * t$
 
 where $N_s$ is the number of values in a spatial direction and its largest value is raised to the (number of dimensions) - 1 power. 
 
