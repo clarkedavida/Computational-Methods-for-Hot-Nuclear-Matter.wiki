@@ -47,6 +47,7 @@ All of this matters because every particle is completely indistinguishable from 
 
 ### What is the deconfinement transition?
 
+Confinement is essentially the principle that quarks exist in pairs with anti-quarks, held together by gluons. This is called a bound state. The deconfinement transition is a phase transition wherein particles can escape these bound states, creating a new quark-antiquark pair separate from the original, so long as enough energy is present in the system. The amount of energy needed is called the deconfinement temperature.
 
 ## Introduction: lattice
 
