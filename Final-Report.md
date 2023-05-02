@@ -226,8 +226,28 @@ A more efficient ergodic algorithm for pure SU(3) is the _heat bath_ (HB) algori
 
 Also employed is the _over-relaxation_ (OR) algorithm where a new link variable is selected such that the action remains constant. Since this selection of link variables forces them to remain in a subset of the state space where the corresponding actions are equal, a Markov chain produced by OR only is not ergodic and will not produce the desired equilibrium position. OR is instead used to reduce the number of configurations that have to be generated before they are significantly uncorrelated and is combined with the HB algorithm to keep ergodicity.
 
-### What is autocorrelation and how do I deal with it?
+### What is autocorrelation?
 
+Once the Markov chain Monte Carlo process is at an equilibrium position after a long time, the current configuration $U_1$ only gives one instance of an observable random variable $O_1$. In order to estimate the expectation value, more instances of the random variable must be generated, and this is done through advancement of the Markov chain. However, if the the Markov chain is only advanced by one step, then only one link variable has changed, and the next instance of an observable random variable $O_2$ is highly correlated with the previous instance. Given that two random variables ($X$ and $Y$) are _uncorrelated_ if 
+
+$\langle XY\rangle -\langle X\rangle\langle Y\rangle=0,$ 
+
+correlation can quantified with the normalized _autocorrelation function_
+
+$\Gamma_O(t)=\frac{\langle O_iO_{i+t}\rangle-\langle O_i\rangle\langle O_{i+t}\rangle}{\langle O_i^2\rangle-\langle O_i\rangle^2},$
+
+where $t$ is the separation time between instances of observable random variables. An estimator for the normalized 
+autocorrelation function is 
+
+$\Gamma_O(t)=\frac{1}{(N-t)\sigma_O^2}\displaystyle\sum_{i=1}^{N-t}(O_i-\bar{O})(O_{i+t}-\bar{O})$.
+
+The _integrated autocorrelation time_ for the observable $O$ is
+
+$\tau_{O,{\rm int}}=\frac{1}{2}+\sum_{t=1}^{N}\Gamma_O(t)$
+
+The standard error for the correlated case is given by $\sigma_{\hat{O}}=\sigma_O\sqrt{\frac{2\tau_{O,{\rm int}}}{N}}$. 
+For the uncorrelated case $\tau_{O,{\rm int}}=\frac{1}{2}$ as the normalized correlation function vanishes, and the 
+uncorrelated square of the standard error is recovered.
 
 ## Introduction: computer implementation
 
@@ -301,6 +321,9 @@ In particular, we implemented there an option for natural spline fitting for thi
 The following table gives all configurations used in our study. Each author took charge of one $N_\tau$ value and tried
 to generate 1000 configurations on University of Utah's Center for High Performance Computing. The $N_\tau=14$ data hit
 a one day time limit. Results for this $N_\tau$ were found to be statistically robust enough not to require further generation.
+For each $N_\tau$ and $T$ combination far away $T_d$, we computed $\tau_{\rm int}$ for $|P|$ and find it to be statistically
+compatible with $1/2$. Results for $N_\tau=14$ and near $T_d$ were found to have $\tau_{\rm int}\approx 3/2$. Hence we treat
+our data as effectively independent, with the understanding that this data point has a slightly incorrect error bar.
 Temperatures are obtained from $\beta=6/g^2$ and $N_\tau$ by using the Sommer scale $r_0$ to set the scale [[8]](#8)[[9]](#9).
 
 | $N_\tau$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
@@ -470,8 +493,8 @@ KE wrote the "How to speed things up?" and "How to calculate a mean and error ba
 
 DM wrote the "What is QCD", "What is SU(3)", and the "How is the lattice defined?" subsections. He generated and analyzed $N_\tau=6$ data.
 
-CR wrote the "What are phase transitions", "What is Markov Chain Monte Carlo", and "How to make new configurations" subsections. He also contributed to the "How will we diagnose deconfinement" subsection. He generated and analyzed $N_\tau=10$ data. Finally he helped design and implement a Python method to find inflection points using splines.
+CR wrote the "What are phase transitions", "What is Markov Chain Monte Carlo", "What is autocorrelation?", and "How to make new configurations" subsections. He also contributed to the "How will we diagnose deconfinement" subsection. He generated and analyzed $N_\tau=10$ data. Finally he helped design and implement a Python method to find inflection points using splines.
 
-EW wrote the "How to store space-time on a computer" subsection. He generated and analyzed $N_\tau=8$ data.
+EW wrote the "How to store space-time on a computer" and "What is deconfinement" subsections. He generated and analyzed $N_\tau=8$ data.
 
 All authors contributed to planning the Markov chains.
