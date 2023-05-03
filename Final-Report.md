@@ -243,7 +243,7 @@ $\Gamma_O(t)=\frac{1}{(N-t)\sigma_O^2}\displaystyle\sum_{i=1}^{N-t}(O_i-\bar{O})
 
 The _integrated autocorrelation time_ for the observable $O$ is
 
-$\tau_{O,{\rm int}}=\frac{1}{2}+\sum_{t=1}^{N}\Gamma_O(t)$
+$\tau_{O,{\rm int}}=\frac{1}{2}+\displaystyle\sum_{t=1}^{N}\Gamma_O(t)$
 
 The standard error for the correlated case is given by $\sigma_{\hat{O}}=\sigma_O\sqrt{\frac{2\tau_{O,{\rm int}}}{N}}$. 
 For the uncorrelated case $\tau_{O,{\rm int}}=\frac{1}{2}$ as the normalized correlation function vanishes, and the 
