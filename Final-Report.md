@@ -247,7 +247,7 @@ $\tau_{O,{\rm int}}=\frac{1}{2}+\sum_{t=1}^{N}\Gamma_O(t)$
 
 The standard error for the correlated case is given by $\sigma_{\hat{O}}=\sigma_O\sqrt{\frac{2\tau_{O,{\rm int}}}{N}}$. 
 For the uncorrelated case $\tau_{O,{\rm int}}=\frac{1}{2}$ as the normalized correlation function vanishes, and the 
-uncorrelated square of the standard error is recovered.
+uncorrelated standard error is recovered.
 
 ## Introduction: computer implementation
 
