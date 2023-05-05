@@ -47,7 +47,13 @@ All of this matters because every particle is completely indistinguishable from 
 
 ### What is the deconfinement transition?
 
-Confinement is essentially the principle that quarks exist in pairs with anti-quarks, held together by gluons. This is called a bound state. The deconfinement transition is a phase transition wherein particles can escape these bound states, creating a new quark-antiquark pair separate from the original, so long as enough energy is present in the system. The amount of energy needed is called the deconfinement temperature.
+Confinement is essentially the principle that, at typical pressures and temperatures, quarks exist in pairs with anti-quarks, or as discussed above in color-neutral triplets, held together by gluons. This is called a _bound state_. In the confined phase, assuming the quark masses are infinite, the potential energy of a quark-antiquark pair interacting via the strong force is given by
+
+$V_{\bar{q}q}(r)=A-\frac{B}{r}+\sigma r$,
+
+where $r$ is the separation between the quark and antiquark, $A$ and $B>0$ are constants, and $\sigma>0$ is called the _string tension_. From this potential, we see that when $r$ is large, the potential grows linearly, hence the quarks cannot escape each other.
+
+The deconfinement transition is a change of phase, wherein quarks and gluons can escape these bound states, creating a plasma of freely moving quarks and gluons. This is the _quark-gluon plasma_ (QGP). Physicists believe that the universe was dominated by QGP a fraction of a second after the big bang. The temperature at which quarks and gluons escape these bound states is called the _deconfinement temperature_, which we denote $T_d$.
 
 ## Introduction: lattice
 
@@ -121,8 +127,6 @@ $\langle P\rangle=0$  means confined
 
 $\langle P\rangle>0$ means deconfined
 
-
-### How will we deal with systematic errors?
 
 
 ## Introduction: statistics of correlated data
