@@ -1,0 +1,1 @@
+# Removing systematic errors in our pure SU(3) $T_d$ determination
