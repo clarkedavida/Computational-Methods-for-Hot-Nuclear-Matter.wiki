@@ -1,4 +1,4 @@
-# Undergraduate project: Removing systematic errors in our pure SU(3) $T_d$ determination
+# Undergraduate project: Reducing systematic error in our pure SU(3) $T_d$ determination
 
 **Authors:** [D. A. Clarke](https://github.com/clarkedavida), [Kai Ebira](https://github.com/kaiebira), [Daeton McClure](https://github.com/DaetonM), [Coleman Rohde](https://github.com/rohdog2003).
 
