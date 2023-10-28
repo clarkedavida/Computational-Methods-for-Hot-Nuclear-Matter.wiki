@@ -14,7 +14,8 @@
 1. write code to measure polyakov loop susceptibility
 2. apply code to all existing data
 3. read up on reweighting
-4. try to understand Berg's fortran code
+4. try to understand Berg's fortran code (dclarke@hepmath:~/0_LGT/versions_SU2Higgs/SU2Higgsv2.1/08x08/2p300$ 
+)
 5. implement in AnalysisToolbox? SIMULATeQCD?
 6. check that it passes some analytic and physics checks. can you compare with some other trusted code?
 7. run on all existing data to get cross-check of $T_d$
