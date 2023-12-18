@@ -96,6 +96,8 @@
 ## Results: Finite size scaling
 
 ### How many configurations were made?
+
+For our configurations, a $N_\tau$ of 12 was used:
 | $N_s$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
 |---        |---       |---       |---             |
 | 18        | 6.031    |       | 1e4            |
