@@ -26,7 +26,7 @@
 
 In mathematical terms, a spline is a piecewise polynomial function used for approximation and interpolation of data. The term refers to a computational tool that smooths and connects data points with polynomial segments. Each segment is defined by control points, and the degree of the polynomial determines the spline's smoothness and flexibility. Splines are valued for their ability to create smooth, continuous curves from discrete data points. This attribute makes them useful in various fields, ranging from computer graphics to statistical data analysis, which was the context in our case. The spline ensures that the function produced is continuous by having the derivative of each segment equal to each other at the control points.
 
-### Application
+### What was the application to our study?
 
 
 ## Results: computational setup
