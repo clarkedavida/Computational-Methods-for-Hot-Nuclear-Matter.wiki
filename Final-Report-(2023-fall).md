@@ -29,6 +29,8 @@ In mathematical terms, a spline is a piecewise polynomial function used for appr
 ### What was the application to our study?
 
 
+
+
 ## Results: computational setup
 
 ### How many configurations were made?
