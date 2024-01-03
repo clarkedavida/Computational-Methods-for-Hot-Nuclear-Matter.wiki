@@ -28,6 +28,8 @@ In mathematical terms, a spline is a piecewise polynomial function used for appr
 
 ### What was the application to our study?
 
+(talking about splines, and code)
+
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/spline_ex.png)
 
 
