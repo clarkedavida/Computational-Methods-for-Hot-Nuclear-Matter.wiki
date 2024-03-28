@@ -8,17 +8,27 @@
 
 ## Introduction: general
 
-## Planning:
+This SRI stream has focused on using lattice field theory to learn about the phase change that nuclear matter
+experiences when it is subjected to sufficiently high temperatures. In our [original study](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/wiki/Final-Report-(2023-spring)), we looked at a simplified model
+of QCD matter, the pure SU(3) system. In pure SU(3) one imagines a system where quarks are infinitely heavy, and
+hence all dynamics are due to the gluons, which bind strongly-interacting particles like quarks into hadrons like protons
+and neutrons. Simulating pure SU(3) instead of including dynamical quarks decreases the computational cost substantially.
+Moreover the nature of the phase change is different: The phase change for dynamical quarks is known to be a smooth
+crossover, while pure SU(3) exhibits a sharp, first-order transition.
 
-### Reweighting
-1. write code to measure polyakov loop susceptibility
-2. apply code to all existing data
-3. read up on reweighting
-4. try to understand Berg's fortran code (dclarke@hepmath:~/0_LGT/versions_SU2Higgs/SU2Higgsv2.1/08x08/2p300$ 
-)
-5. implement in AnalysisToolbox? SIMULATeQCD?
-6. check that it passes some analytic and physics checks. can you compare with some other trusted code?
-7. run on all existing data to get cross-check of $T_d$
+The order parameter of this transition is the absolute value of the Polyakov loop, $|P|$. 
+In the infinite-volume limit, since this is a first-order transition, the Polyakov loop
+as a function of temperature $T$ changes sharply
+at the deconfinement temperature $T_d$.  At finite volume where we simulate, this sharp change softens,
+and an estimator for $T_d$ is its inflection point. Historically, this inflection point has been
+estimated by looking out for a maximum in the Polyakov loop susceptibility, $\chi_{|P|}$, which
+can be thought of as a temperature derivative of $|P|$. Finding this peak usually involves a technique
+called _reweighting_. Since we lacked reweighting software for our last study, we opted to find
+this inflection point using splines. Ultimately we found a result that disagrees with the literature
+result by roughly 2%.
+
+In this study, we look for this origin of this discrepancy. In order to investigate its origin, we simulated at finer lattice spacings, cross-checked our finite size effects, and most importantly, implemented reweighting. We find XXX
+
 
 ## Introduction: Splines
 
