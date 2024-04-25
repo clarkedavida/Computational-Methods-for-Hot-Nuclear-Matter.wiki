@@ -69,7 +69,6 @@ for Nt in Nts:
     Td, Tde = bootstrap_from_gauss(getTd, PM, PE, 1000)
     Tds.append(Td)
     Tderrs.append(Tde)
-
 ```
 
 
