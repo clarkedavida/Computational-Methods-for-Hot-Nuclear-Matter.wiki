@@ -45,12 +45,31 @@ $s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$ where $A, B, C, D$ $\in 
 In our interpolations, we used natural splines of order three. A natural spline is one in which the knots are evenly spaced across the dataset. Below you can find a small [code](https://github.com/LatticeQCD/AnalysisToolbox/blob/main/latqcdtools/math/spline.py) snippet where we used splines in our study as well as an example:
 
 ```
-# Extract Td from inflection point of <|P|> vs T using natural spline
-def getTd(pm):
-    spl = getSpline(T, pm, natural=True)
-    dPdT = diff_deriv(t, spl)
-    maxIndex = np.argmax(dPdT)
-    return t[maxIndex]
+for Nt in Nts:
+    T = []
+    Ns = Nt**3
+
+    # Read in Polyakov loop measurements,
+    beta, PM, PE = readTable('ploop/Nt'+str(Nt)+'.txt', usecols=(0,1,2))
+
+    # Create array of temperatures in physical units
+    for b in beta:
+        lp = latticeParams(Ns, Nt, b, scaleType='r0')
+        T.append(lp.getT())
+    t = np.linspace(T[0], T[-1], 1001)
+
+    # Extract Td from inflection point of <P> vs T using natural spline
+    def getTd(pm):
+        spl = getSpline(T, pm, natural=True)
+        dpdT = diff_deriv(t, spl)
+        maxIndex = np.argmax(dpdT)
+        return t[maxIndex]
+
+    # Error in Td estimate comes from 1000 Gaussian bootstrap samples
+    Td, Tde = bootstrap_from_gauss(getTd, PM, PE, 1000)
+    Tds.append(Td)
+    Tderrs.append(Tde)
+
 ```
 
 
