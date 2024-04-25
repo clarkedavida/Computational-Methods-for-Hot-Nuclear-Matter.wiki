@@ -34,13 +34,15 @@ In this study, we look for this origin of this discrepancy. In order to investig
 
 ### What is a spline?
 
-A spline is a piecewise polynomial function used for approximation and interpolation of data. The term refers to a computational tool that smooths and connects data points with polynomial segments. Each segment is defined by control points, and the degree of the polynomial determines the spline's smoothness and flexibility. Splines are valued for their ability to create smooth, continuous curves from discrete data points. This attribute makes them useful in various fields, ranging from computer graphics to statistical data analysis, which was the context in our case. The spline ensures that the function produced is continuous by having the derivative of each segment equal to each other at the control points.
+A spline is a piecewise polynomial function used for approximation and interpolation of data. The term refers to a computational tool that smooths and connects data points with polynomial segments. Each segment is defined by "knots", and the degree of the polynomial determines the spline's smoothness and flexibility. Splines are valued for their ability to create smooth, continuous curves from discrete data points. This attribute makes them useful in various fields, ranging from computer graphics to statistical data analysis, which was the context in our case. The spline ensures that the function produced is continuous by having the derivative of each segment equal to each other at the knots.
 
 ### What was the application to our study?
 
-The most common form of a spline is a cubic spline, where the spline is composed of piecewise polynomials of order 3. The general form of a cubic spline between control points $x_i$ and $x_{i+1}$ is:
+The most common form of a spline is a cubic spline, where the spline is composed of piecewise polynomials of order three. The general form of a cubic spline between knots $x_i$ and $x_{i+1}$ is:
 
-$s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$, where $A, B, C, D$ $\in \mathbb{R}$.
+$s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$ where $A, B, C, D$ $\in \mathbb{R}$.
+
+In our interpolations, we used natural splines of order three. A natural spline is a one in which the knots are evenly spaced across the dataset.
 
 
 
