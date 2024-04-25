@@ -108,14 +108,7 @@ Let us explain the strategy.
 Consider the expectation value of an observable $X$ calculated
 at $\beta'$. We have
 
-$
-  \langle X\rangle_{\beta'}=Z_{\beta'}^{-1}\int\dd{\phi}e^{-\beta'E(\phi)}X(\phi)
-                  e^{(\beta-\beta)E(\phi)}
-                 =Z_{\beta'}^{-1}\int\dd{\phi}e^{(\beta-\beta')E(\phi)}
-                  X(\phi)e^{-\beta E(\phi)}
-                 =Z_{\beta'}^{-1}Z_{\beta}\langle e^{(\beta-\beta')E}X\rangle_\beta
-                 =\langle\frac{Z_\beta}{Z_{\beta'}}e^{(\beta-\beta')E}X\rangle_\beta.
-$
+$\langle X\rangle_{\beta'}=Z_{\beta'}^{-1}\int dU e^{-\beta'E(\phi)}X(U)e^{(\beta-\beta)E(U)}=Z_{\beta'}^{-1}\int dU e^{(\beta-\beta')E(U)}X(U)e^{-\beta E(U)}=Z_{\beta'}^{-1}Z_{\beta}\langle e^{(\beta-\beta')E}X\rangle_\beta=\langle\frac{Z_\beta}{Z_{\beta'}}e^{(\beta-\beta')E}X\rangle_\beta.$
 
 We can calculate the expectation value in the last line
 using data from a time series generated at $\beta$,
