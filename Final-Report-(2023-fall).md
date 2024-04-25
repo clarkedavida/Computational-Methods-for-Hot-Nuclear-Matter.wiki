@@ -107,19 +107,21 @@ Let us explain the strategy.
 
 Consider the expectation value of an observable $X$ calculated
 at $\beta'$. We have
-$$
+
+$
   \langle X\rangle_{\beta'}=Z_{\beta'}^{-1}\int\dd{\phi}e^{-\beta'E(\phi)}X(\phi)
                   e^{(\beta-\beta)E(\phi)}
                  =Z_{\beta'}^{-1}\int\dd{\phi}e^{(\beta-\beta')E(\phi)}
                   X(\phi)e^{-\beta E(\phi)}
                  =Z_{\beta'}^{-1}Z_{\beta}\langle e^{(\beta-\beta')E}X\rangle_\beta
                  =\langle\frac{Z_\beta}{Z_{\beta'}}e^{(\beta-\beta')E}X\rangle_\beta.
-$$
+$
+
 We can calculate the expectation value in the last line
 using data from a time series generated at $\beta$,
 and this gives us an estimate for $\langle X\rangle_{\beta'}$.
 Reweighting is only useful when
-$E\Delta\beta=\order{1}$. Since $E$ is extensive, this leads to the
+$E\Delta\beta=\mathcal{O}(1)$. Since $E$ is extensive, this leads to the
 expectation that the range of $\beta$ where reweighting
 gives reliable information is suppressed for large volumes.
 
