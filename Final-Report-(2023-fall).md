@@ -11,7 +11,7 @@
 This SRI stream has focused on using lattice field theory to learn about the phase change that nuclear matter
 experiences when it is subjected to sufficiently high temperatures. In our [original study](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/wiki/Final-Report-(2023-spring)), we looked at a simplified model
 of QCD matter, the pure SU(3) system. In pure SU(3) one imagines a system where quarks are infinitely heavy, and
-hence all dynamics are due to the gluons, which bind strongly-interacting particles like quarks into hadrons like protons
+hence all dynamics are due to the gluons, particles that bind strongly-interacting particles like quarks into hadrons like protons
 and neutrons. Simulating pure SU(3) instead of including dynamical quarks decreases the computational cost substantially.
 Moreover the nature of the phase change is different: The phase change for dynamical quarks is known to be a smooth
 crossover, while pure SU(3) exhibits a sharp, first-order transition.
@@ -27,7 +27,7 @@ called _reweighting_. Since we lacked reweighting software for our last study, w
 this inflection point using splines. Ultimately we found a result that disagrees with the literature
 result by roughly 2%.
 
-In this study, we look for this origin of this discrepancy. In order to investigate its origin, we simulated at finer lattice spacings, cross-checked our finite size effects, and most importantly, implemented reweighting. We find XXX
+In this study, we look for this origin of this discrepancy. In order to investigate its origin, we simulated at finer lattice spacings, cross-checked our finite size effects, and most importantly, implemented reweighting. We find XXX.
 
 
 ## Introduction: Splines
@@ -75,7 +75,7 @@ for Nt in Nts:
 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/spline_ex.png)
 
-This graph depicts a spline interpolation of data from our $N_\tau = 12$ runs.
+This graph depicts a spline interpolation of data from our 
 
 
 ## Results: computational setup
