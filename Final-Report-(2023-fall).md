@@ -40,7 +40,7 @@ A spline is a piecewise polynomial function used for approximation and interpola
 
 The most common form of a spline is a cubic spline, where the spline is composed of piecewise polynomials of order 3. The general form of a cubic spline between control points $x_i$ and $x_{i+1}$ is:
 
-$s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$, where $A, B, C, D$ $\in \RR$.
+$s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$, where $A, B, C, D$ $\in \mathbb{R}$.
 
 
 
