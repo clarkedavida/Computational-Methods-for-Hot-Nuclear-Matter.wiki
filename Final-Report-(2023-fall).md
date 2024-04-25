@@ -75,7 +75,7 @@ for Nt in Nts:
 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/spline_ex.png)
 
-This graph depicts a spline interpolation of data from our 
+This graph depicts a spline interpolation of data from our $N_\tau = 12$ runs.
 
 
 ## Results: computational setup
