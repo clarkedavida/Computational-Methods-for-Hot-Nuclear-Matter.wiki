@@ -77,6 +77,51 @@ for Nt in Nts:
 
 This plot depicts a spline interpolation of data from our $N_\tau = 12$ runs.
 
+## Introduction: reweighting
+
+As discussed above, the critical temperature at finite volume
+$T_c(N_s)$ can be found by location in the peak of the
+plot of $\chi$ vs. $T$, or equivalently,
+$\chi$ vs. $\beta$. In practice, the peak falls between
+two measurements $\chi(\beta_0)$ and $\chi(\beta_1)$ that
+fall at statistically compatible heights. Obvious strategies
+to increase the precision of the peak height location include
+(1) increasing the statistics, which gives you a clearer picture
+whether one $\chi$ measurement is larger than the other,
+and (2) simulating at a point in between. Unfortunately both
+of these ideas are computationally expensive, as they
+typically require a doubling or quadrupling of statistics
+at the known $\beta_0$, $\beta_1$ or creating a whole new
+Markov chain somewhere between the points.
+
+_Reweighting_ is a strategy to avoid this [[1]](#1).
+The idea is to use
+some information that you already know about the system
+(in this case the action/Hamiltonian) to estimate what the
+result $\chi(\beta')$ would be at some new value $\beta'$.
+We choose one of the two $\beta_0$, $\beta_1$, which we
+from now on call $\beta$, which is our _simulation point_.
+We use results at the simulation point along with
+the action to infer results at the _reweight point_ $\beta'$.
+Let us explain the strategy.
+
+Consider the expectation value of an observable $X$ calculated
+at $\beta'$. We have
+$$
+  \langle X\rangle_{\beta'}=Z_{\beta'}^{-1}\int\dd{\phi}e^{-\beta'E(\phi)}X(\phi)
+                  e^{(\beta-\beta)E(\phi)}
+                 =Z_{\beta'}^{-1}\int\dd{\phi}e^{(\beta-\beta')E(\phi)}
+                  X(\phi)e^{-\beta E(\phi)}
+                 =Z_{\beta'}^{-1}Z_{\beta}\langle e^{(\beta-\beta')E}X\rangle_\beta
+                 =\langle\frac{Z_\beta}{Z_{\beta'}}e^{(\beta-\beta')E}X\rangle_\beta.
+$$
+We can calculate the expectation value in the last line
+using data from a time series generated at $\beta$,
+and this gives us an estimate for $\langle X\rangle_{\beta'}$.
+Reweighting is only useful when
+$E\Delta\beta=\order{1}$. Since $E$ is extensive, this leads to the
+expectation that the range of $\beta$ where reweighting
+gives reliable information is suppressed for large volumes.
 
 ## Results: computational setup
 
@@ -193,3 +238,21 @@ For our configurations, a $N_\tau$ of 12 was used, with varying $N_s$ :
 Someone enterprising should upload a picture of the A+B*Ns^3 fit along with
 the chi2/dof to show how first-order this is. Cite literature that shows this
 already.
+
+
+## Acknowledgements
+
+We would like to thank the folks organizing the Science Research Initiative (SRI) for managing that framework, without which this project would not exist. DAC is especially grateful for their support, patience, and encouragement.
+DAC would also like to thank [Carleton DeTar](https://github.com/detar) for letting DAC know about the SRI opportunity and for being a knowledgeable and empathetic mentor and friend.
+We acknowledge the computing resources of the CHPC.
+
+## References
+
+<a id="1">[1]</a>
+A. M. Ferrenberg and R. H. Swensden, "New Monte Carlo technique for studying phase transitions", Phys. Rev. Lett. 63, 1989.
+
+
+## Author contributions
+
+DAC led the project, is an author of the SIMULATeQCD code, and
+the lead developer for the AnalysisToolbox. He also wrote the abstract, the "Introduction: general" section, and the "Introduction: reweighting" section. Finally he edited this report.
