@@ -42,7 +42,7 @@ The most common form of a spline is a cubic spline, where the spline is composed
 
 $s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$ where $A, B, C, D$ $\in \mathbb{R}$.
 
-In our interpolations, we used natural splines of order three. A natural spline is one in which the knots are evenly spaced across the dataset. Below you can find a small [code](https://github.com/LatticeQCD/AnalysisToolbox/blob/main/latqcdtools/math/spline.py) snippet where we used splines in our study as well as an example:
+In our interpolations, we used natural splines of order three. A natural spline is one in which the knots are evenly spaced across the dataset. Below you can find a small [code](https://github.com/LatticeQCD/AnalysisToolbox/blob/main/latqcdtools/math/spline.py) snippet where we used splines in our study as well as a visual example:
 
 ```
 for Nt in Nts:
