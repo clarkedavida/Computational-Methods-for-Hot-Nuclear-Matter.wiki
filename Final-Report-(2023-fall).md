@@ -122,9 +122,11 @@ gives reliable information is suppressed for large volumes.
 
 An alternative method to study the behavior near the critical point in pure SU(3) is to study the effects of *finite size scaling*. The critical phenomena in pure SU(3) are characterized by critical exponents and scaling laws, which describe how physical observables change with system size and temperature. Finite size scaling theory claims that near a critical point, physical quantities such as susceptibility, specific heat, or order parameters (like the Polyakov loop) scale with system size according to specific scaling laws. These scaling laws can be expressed in terms of the ratio $\frac{L}{\xi}$, where $L$ is the extension of the lattice and $\xi$ is the correlation length. This ratio is said to diverge at the critical point.
 
-For this study, we took a look at the scaling of susceptibility $\chi$ with increasing lattice extension $L$ in the spatial direction ($N_s$). We claim that in pure SU(3), the critical point is associated with a first-order phase transition. We aim to find that:
+For this study, we took a look at the scaling of susceptibility $\chi$ with increasing lattice extension $L$ in the spatial direction ($N_s$). We claim that in pure SU(3), the critical point is associated with a first-order phase transition. We aim to find that
 
-$\chi_{max} \sim L^d$, where $\chi_{max}$ is the maximum susceptibility of the lattice, $L$ is the extension, and $d$ is the dimension of the lattice.
+$\chi_{max} \sim L^d$
+
+where $\chi_{max}$ is the maximum susceptibility of the lattice, $L$ is the extension, and $d$ is the dimension of the lattice.
 
 ## Results: computational setup
 
