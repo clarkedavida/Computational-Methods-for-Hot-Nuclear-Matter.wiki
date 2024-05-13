@@ -243,11 +243,7 @@ For our configurations, a $N_\tau$ of 12 was used, with varying $N_s$ :
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.png)
 
-As seen in this figure, this fit is indicative of a first-order phase transition as per our discussions above. We should see that $\chi_{max} scales linearly to $N_s^3$.
-
-Someone enterprising should upload a picture of the A+B*Ns^3 fit along with
-the chi2/dof to show how first-order this is. Cite literature that shows this
-already.
+As seen in this figure, this fit is indicative of a first-order phase transition as per our discussions above. We should see that $\chi_{max}$ scales linearly to $N_s^3$.
 
 
 ## Acknowledgements
