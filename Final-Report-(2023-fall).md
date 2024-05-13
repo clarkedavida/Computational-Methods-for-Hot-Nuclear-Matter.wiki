@@ -241,6 +241,9 @@ For our configurations, a $N_\tau$ of 12 was used, with varying $N_s$ :
 | 48  | 6.652   |         | 1.0e4   |
 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
+
+As stated earlier, finite scaling factors are said to diverge near the critical point. We can see this behavior in the above figure. As extension in the spatial direction $N_s$ increases, the divergence of susceptibility $\chi$ becomes more pronounced. This divergence coincides with deconfinement temperatures we reported previously, further indicating of a critical point.
+
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.png)
 
 As seen in this figure, this fit is indicative of a first-order phase transition as per our discussions above. We should see that $\chi_{max}$ scales linearly to $N_s^3$.
