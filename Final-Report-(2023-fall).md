@@ -120,7 +120,7 @@ gives reliable information is suppressed for large volumes.
 
 ## Introduction: finite size scaling
 
-An alternative method to study the behavior near the critical point in pure SU(3) is to study the effects of *finite size scaling*. 
+An alternative method to study the behavior near the critical point in pure SU(3) is to study the effects of *finite size scaling*. The critical phenomena in pure SU(3) are characterized by critical exponents and scaling laws, which describe how physical observables change with system size and temperature. Finite size scaling theory claims that near a critical point, physical quantities such as susceptibility, specific heat, or order parameters (like the Polyakov loop) scale with system size according to specific scaling laws. These scaling laws can be expressed in terms of the ratio $frac{L}{\xi}$, where $L$ is the extension of the lattice and $\xi$ is the correlation length. This ratio is said to diverge at the critical point.
 
 ## Results: computational setup
 
