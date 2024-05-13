@@ -118,6 +118,10 @@ $E\Delta\beta=\mathcal{O}(1)$. Since $E$ is extensive, this leads to the
 expectation that the range of $\beta$ where reweighting
 gives reliable information is suppressed for large volumes.
 
+## Introduction: finite size scaling
+
+An alternative method to study the behavior near the critical point in pure SU(3) is to study the effects of *finite size scaling*. 
+
 ## Results: computational setup
 
 ### How many configurations were made?
