@@ -231,6 +231,7 @@ For our configurations, a $N_\tau$ of 12 was used, with varying $N_s$ :
 | 48  | 6.652   |         | 1.0e4   |
 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.png)
 
 Someone enterprising should upload a picture of the A+B*Ns^3 fit along with
 the chi2/dof to show how first-order this is. Cite literature that shows this
