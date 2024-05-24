@@ -122,11 +122,11 @@ gives reliable information is suppressed for large volumes.
 
 An alternative method to study the behavior near the critical point in pure SU(3) is to study the effects of *finite size scaling*. Generally speaking, critical phenomena are characterized by scaling laws, which describe how physical observables change with control parameters like system size and temperature. Finite size scaling theory claims that near a phase transition, physical quantities such as susceptibility, specific heat, or order parameters (like the Polyakov loop) scale with system size according to specific scaling laws. These scaling laws can be expressed in terms of the ratio $\frac{L}{\xi}$, where $L$ is the extension of the lattice and $\xi$ is the correlation length. For a second-order transition, this ratio diverges at the critical point.
 
-For this study, we took a look at the scaling of Polyakov loop susceptibility $\chi_{|P|}$ with increasing lattice extension in the spatial direction ($N_s$). In pure SU(3), the deconfinement phase transition is of first order [[2]](#2) [[3]](#3). Thus, we aim to find that
+For this study, we took a look at the scaling of Polyakov loop susceptibility $\chi_{|P|}$ with increasing lattice extension in the spatial direction $N_s$. In pure SU(3), the deconfinement phase transition is of first order [[2]](#2) [[3]](#3). Thus, we aim to find that
 
 $\chi_{max} \sim N_s^3$
 
-where $\chi_{max}$ is the maximum Polyakov loop susceptibility. (If the transition had been of second order, $\chi_{max}$ would have scaled with a different power of $N_s$, controlled by universal critical exponents.)
+where $\chi_{max}$ is the maximum of the Polyakov loop susceptibility as a function of temperature. (If the transition had been of second order, $\chi_{max}$ would have scaled with a different power of $N_s$, controlled by universal critical exponents.)
 
 ## Results: computational setup
 
