@@ -130,7 +130,23 @@ where $\chi_{max}$ is the maximum of the Polyakov loop susceptibility as a funct
 
 ## Results: computational setup
 
+
+### What software did we use?
+
+As with our last study, we generated configurations and measure Polyakov loops using [SIMULATeQCD](https://github.com/LatticeQCD/SIMULATeQCD).
+Each student computed averages and unbiased error bars using self-written Python scripts.
+Spline interpolations and bootstrapping were done using the [AnalysisToolbox](https://github.com/LatticeQCD/AnalysisToolbox).
+We implemented a reweighting module in the AnalysisToolbox for this part of the study.
+
 ### How many configurations were made?
+
+The following table gives the statistics of configurations in our study that had an *aspect ratio* of 3, i.e.
+for these configurations $N_s/N_\tau=3$. This aspect ratio was originally chosen because the transition
+temperature location has been found in previous studies to depend only very mildly on $N_s$
+starting around 3 [[4]](#4). We took over measurements from our previous study and supplemented many
+ensembles with increased statistics. In addition, we have ensembles on finer lattices
+with $N_\tau=16$, 18, and 20. As in the last study, we set the scale with the Sommer scale $r_0$.
+
 | $N_\tau$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
 |---        |---       |---       |---             |
 | 6         | 5.687    | 198      | 1.0e4           |
@@ -198,13 +214,14 @@ where $\chi_{max}$ is the maximum of the Polyakov loop susceptibility as a funct
 |           | 6.807  | 349      |            |   
 |           | 7.062  | 478      |            |  
 
-## Results: Improved continuum-limit extrapolation
+We were further interested in this study by how $\chi_{max}$ scales with lattice size.
+While $T_d$ should not depend strongly on $N_s$ at these aspect ratios, we wanted
+to see whether our (also small) discrepancy with the literature value
+could be explained by finite-size effects. To this end, we produced for some
+$N_\tau$ lattices of several aspect ratios. These ensembles along with their
+statistics are summarized in the table below.
 
-## Results: Finite size scaling
 
-### How many configurations were made?
-
-For our configurations, a $N_\tau$ of 12 was used, with varying $N_s$ :
 | $N_s$  | $\beta$  |$T$ [MeV] | $N_{\rm conf}$ |
 |-----|---------|---------|---------|
 | 18  | 6.031   |  198       | 1.0e4   |
@@ -240,6 +257,10 @@ For our configurations, a $N_\tau$ of 12 was used, with varying $N_s$ :
 |   | 6.414   |   349      | 1.0e4   |
 |   | 6.652   |   478      | 1.0e4   |
 
+## Results: Improved continuum-limit extrapolation
+
+## Results: Finite size scaling
+
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
 
 As stated earlier, finite scaling factors are said to diverge near the critical point. We can see this behavior in the above figure. As extension in the spatial direction $N_s$ increases, the divergence of susceptibility $\chi$ becomes more pronounced. This divergence coincides with deconfinement temperatures we reported previously, further indicating of a critical point.
@@ -265,6 +286,10 @@ M. Fukugita, M. Okawa, and A. Ukawa, "Order of the deconfining phase transition 
 
 <a id="3">[3]</a>
 M. Fukugita, M. Okawa, and A. Ukawa, "Finite-size scaling study of the deconfining phase transition in pure SU(3) lattice gauge theory", Nucl. Phys. B 337, 1990.
+
+<a id="4">[4]</a> 
+A. Francis et al. "Critical point and scale setting in SU(3) plasma: An update", Phys. Rev. D, 91(9):096002,
+2015.
 
 ## Author contributions
 
