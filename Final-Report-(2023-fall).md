@@ -205,14 +205,14 @@ with $N_\tau=16$, 18, and 20. As in the last study, we set the scale with the So
 |           | 6.672  | 327      | 4.0e3          |
 |           | 6.723  | 349      | 4.0e3          |
 |           | 6.976  | 478      | 4.0e3          |
-| 20        | 6.373  | 198      |            |      
-|           | 6.534  | 246      |            |      
-|           | 6.600  | 268      |            |
-|           | 6.663  | 291      |            |
-|           | 6.7132  | 313      |            |
-|           | 6.755  | 327      |            |
-|           | 6.807  | 349      |            |   
-|           | 7.062  | 478      |            |  
+| 20        | 6.373  | 198      |  1.3e3          |      
+|           | 6.534  | 246      |     1.3e3       |      
+|           | 6.600  | 268      |          1.3e3  |
+|           | 6.663  | 291      |  1.3e3          |
+|           | 6.7132  | 313      |    1.4e3        |
+|           | 6.755  | 327      |    1.3e3        |
+|           | 6.807  | 349      |     1.3e3       |   
+|           | 7.062  | 478      |      1.3e3      |  
 
 We were further interested in this study by how $\chi_{max}$ scales with lattice size.
 While $T_d$ should not depend strongly on $N_s$ at these aspect ratios, we wanted
@@ -256,6 +256,14 @@ statistics are summarized in the table below.
 |   | 6.367   |   327      | 1.0e4   |
 |   | 6.414   |   349      | 1.0e4   |
 |   | 6.652   |   478      | 1.0e4   |
+| 60  | 6.031   |  198       | 1.0e3   |
+|   | 6.169   |  246      | 1.0e3   |
+|   | 6.227   |    268     | 1.0e3   |
+|   | 6.284   |   291      | 1.0e3   |
+|   | 6.33514 |    313     | 1.0e3   |
+|   | 6.367   |   327      | 1.0e3   |
+|   | 6.414   |   349      | 1.0e3   |
+|   | 6.652   |   478      | 1.0e3   |
 
 ## Results: Improved continuum-limit extrapolation
 
