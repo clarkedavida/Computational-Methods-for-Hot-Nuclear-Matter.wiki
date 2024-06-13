@@ -275,7 +275,7 @@ As stated earlier, finite scaling factors are said to diverge near the critical 
 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.png)
 
-As seen in this figure, this fit is indicative of a first-order phase transition as per our discussions above. We should see that $\chi_{max}$ scales linearly to $N_s^3$, with a $\frac{\chi^2}{d.o.f}$ of 8.
+As seen in this figure, this fit is indicative of a first-order phase transition as per our discussions above. We should see that $\chi_{max}$ scales linearly to $N_s^3$, with a $\frac{\chi^2}{d.o.f}$ of 0.022.
 
 
 ## Acknowledgements
