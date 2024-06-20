@@ -31,7 +31,7 @@ In this study, we look for this origin of this discrepancy. In order to investig
 
 ## Introduction: Fitting data
 
-In our previous report, we did not go over the topic of fitting our data to a function.
+In our previous report, we did not go over the topic of fitting our data to a function. In this section, we aim to introduce the problem of fitting data, and to emphasize the importance of minimizing the chi-squared ($\chi^2) statistic.
 
 
 ## Introduction: Splines
