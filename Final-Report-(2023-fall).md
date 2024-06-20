@@ -33,6 +33,12 @@ In this study, we look for this origin of this discrepancy. In order to investig
 
 In our previous report, we did not go over the topic of fitting our data to a function. In this section, we aim to introduce the problem of fitting data, and to emphasize the importance of minimizing the chi-squared ($\chi^2$) statistic.
 
+Fitting curves to data is a fundamental problem in data analysis and is important for deriving meaningful insights from our experimental results. There are two primary approaches to curve fitting: one where the form of the fit function is known a priori and another where no such assumption is made.
+
+When the fit function is predetermined, the goal is to estimate the parameters that minimize the discrepancy between the data points and the model. This discrepancy is quantified using $\chi^2$, under the assumption that the data points are independent Gaussian measurements with known standard deviations. Minimizing $\chi^2$ aligns with the maximum likelihood method, providing a robust framework for parameter estimation and error analysis.
+
+In cases where the functional form of the fit is unknown, spline fitting offers a flexible alternative. We will discuss this in the next section.
+
 
 ## Introduction: Splines
 
