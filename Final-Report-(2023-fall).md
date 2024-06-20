@@ -29,6 +29,10 @@ result by roughly 2%.
 
 In this study, we look for this origin of this discrepancy. In order to investigate its origin, we simulated at finer lattice spacings, cross-checked our finite size effects, and most importantly, implemented reweighting. We find XXX.
 
+## Introduction: Fitting data
+
+In our previous report, we did not go over the topic of fitting our data to a function.
+
 
 ## Introduction: Splines
 
