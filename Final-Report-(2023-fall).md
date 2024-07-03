@@ -289,27 +289,25 @@ statistics are summarized in the table below.
 
 Finite size scaling is a crucial technique in lattice QCD studies, allowing us to extrapolate results from finite lattices to the thermodynamic limit. In our investigation of the deconfinement phase transition in pure SU(3), this approach helps us understand how the critical behavior changes with system size and allows us to more accurately determine the nature of the phase transition.
 
-As discussed earlier, critical phenomena are characterized by scaling laws, which describe how physical observables change with control parameters like system size and temperature. For a first-order phase transition, which is expected in pure SU(3), we anticipate that the maximum of the Polyakov loop susceptibility, χ_max, should scale with the spatial lattice size N_s as:
+As discussed earlier, critical phenomena are characterized by scaling laws, which describe how physical observables change with control parameters like system size and temperature. For a first-order phase transition, which is expected in pure SU(3), we anticipate that the maximum of the Polyakov loop susceptibility, $\chi_{max}$, should scale with the spatial lattice size $N_s$ as:
 
-χ_max ∼ N_s^3
+$\chi_{max}$ ∼ $N_s^3$
 
-To test this scaling behavior, we performed simulations at various spatial lattice sizes while keeping the temporal extent N_τ fixed.
+To test this scaling behavior, we performed simulations at various spatial lattice sizes while keeping the temporal extent $N_\tau$ fixed.
 
 ![Chi_overT](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
 
-Figure 1 shows the Polyakov loop susceptibility χ divided by temperature T as a function of temperature for different spatial lattice sizes N_s. As N_s increases, we observe that the peak in χ/T becomes more pronounced and narrower. This behavior is consistent with what we expect near a first-order phase transition, where the susceptibility diverges in the thermodynamic limit.
+This figure shows the Polyakov loop susceptibility $\chi$ divided by temperature $T$ as a function of temperature for different spatial lattice sizes $N_s$. As $N_s$ increases, we observe that the peak in $\frac{\chi}{T}$ becomes more pronounced and narrower. This behavior is consistent with what we expect near a first-order phase transition, where the susceptibility diverges in the thermodynamic limit.
 
 The location of these peaks corresponds closely to the deconfinement temperatures we reported in our previous study, providing further evidence that we are indeed observing the deconfinement phase transition.
 
 ![Chi_max_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.png)
 
-In Figure 2, we plot χ_max as a function of N_s^3 on a log-log scale. The linear relationship observed in this plot strongly supports the expected scaling behavior for a first-order phase transition. We performed a linear fit to this data, which yielded a χ^2/d.o.f of 0.022, indicating an excellent fit to the N_s^3 scaling law.
+In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear relationship observed in this plot strongly supports the expected scaling behavior for a first-order phase transition. We performed a linear fit to this data, which yielded a $\chi^2$/d.o.f of 0.022, indicating an excellent fit to the $N_s^3$ scaling law.
 
-This result provides strong evidence that the deconfinement phase transition in pure SU(3) is indeed first-order, as predicted by theoretical considerations and previous studies. Moreover, it suggests that our approach to determining the critical temperature is robust and that finite-size effects are well-understood in our simulations.
+This result provides strong evidence that the deconfinement phase transition in pure SU(3) is indeed first-order, as predicted by theoretical considerations and previous studies, and suggests that our approach to determining the critical temperature is robust and that finite-size effects are well-understood in our simulations.
 
 The consistency of our finite-size scaling results with theoretical expectations lends further credibility to our determination of the critical temperature. It also suggests that the small discrepancy we observed with literature values in our previous study is unlikely to be due to finite-size effects, and may instead be related to other systematic uncertainties in our approach.
-
-In future work, we could extend this analysis to even larger lattice sizes to further confirm the scaling behavior and potentially reduce systematic uncertainties in our critical temperature determination.
 
 
 ## Acknowledgements
