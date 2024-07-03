@@ -295,7 +295,7 @@ To test this scaling behavior, we performed simulations at various spatial latti
 
 ![Chi_overT](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
 
-This figure shows the Polyakov loop susceptibility $\chi$ divided by temperature $T$ as a function of temperature for different spatial lattice sizes $N_s$. As $N_s$ increases, we observe that the peak in $\frac{\chi}{T}$ becomes more pronounced and narrower. This behavior is consistent with what we expect near a first-order phase transition, where the susceptibility diverges in the thermodynamic limit.
+This figure shows the Polyakov loop susceptibility $\chi$ over temperature $T$ as a function of temperature for different spatial lattice sizes $N_s$. As $N_s$ increases, we observe that the peak in $\chi$ becomes more pronounced and narrower. This behavior is consistent with what we expect near a first-order phase transition, where the susceptibility diverges in the thermodynamic limit.
 
 The location of these peaks corresponds closely to the deconfinement temperatures we reported in our previous study, providing further evidence that we are indeed observing the deconfinement phase transition.
 
