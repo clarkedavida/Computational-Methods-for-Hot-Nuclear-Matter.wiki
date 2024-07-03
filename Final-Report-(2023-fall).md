@@ -52,13 +52,17 @@ A spline is a piecewise polynomial function used for approximation and interpola
 
 ### What was the application to our study?
 
+As mentioned in the previous section, splines provide a flexible alternative when the functional form of the fit is unknown. In our case, we used splines to interpolate our Polyakov loop data and locate the inflection point, which serves as an estimator for the deconfinement temperature.
+
 The most common form of a spline is a cubic spline, where the spline is composed of piecewise polynomials of order three. The general form of a cubic spline between knots $x_i$ and $x_{i+1}$ is:
 
 $s_i(x) = A + B(x - x_i) + C(x - x_i)^2 + D(x - x_i)^3$ where $A, B, C, D$ $\in \mathbb{R}$.
 
-In our interpolations, we used natural splines of order three. A natural spline is one in which the knots are evenly spaced across the dataset. Below you can find a small [code](https://github.com/LatticeQCD/AnalysisToolbox/blob/main/latqcdtools/math/spline.py) snippet where we used splines in our study as well as a visual example:
+In our interpolations, we used natural splines of order three. A natural spline is one in which the knots are evenly spaced across the dataset. We chose this type of spline because it provides a good balance between flexibility and smoothness, which is crucial for accurately locating the inflection point in our Polyakov loop data.
 
-```
+Below you can find a small [code](https://github.com/LatticeQCD/AnalysisToolbox/blob/main/latqcdtools/math/spline.py) snippet where we used splines in our study as well as a visual example:
+
+```python
 for Nt in Nts:
     T = []
     Ns = Nt**3
@@ -85,7 +89,7 @@ for Nt in Nts:
     Tderrs.append(Tde)
 ```
 
-
+This code snippet demonstrates how we used natural cubic splines to interpolate our Polyakov loop data and extract the deconfinement temperature $T_d$. We first read in the data, convert it to physical units, create a spline interpolation, and then find the inflection point of this spline. The error on $T_d$ is estimated using a bootstrap method.
 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/spline_ex.png)
 
