@@ -287,8 +287,6 @@ statistics are summarized in the table below.
 
 ## Results: Finite size scaling
 
-Finite size scaling is a crucial technique in lattice QCD studies, allowing us to extrapolate results from finite lattices to the thermodynamic limit. In our investigation of the deconfinement phase transition in pure SU(3), this approach helps us understand how the critical behavior changes with system size and allows us to more accurately determine the nature of the phase transition.
-
 As discussed earlier, critical phenomena are characterized by scaling laws, which describe how physical observables change with control parameters like system size and temperature. For a first-order phase transition, which is expected in pure SU(3), we anticipate that the maximum of the Polyakov loop susceptibility, $\chi_{max}$, should scale with the spatial lattice size $N_s$ as:
 
 $\chi_{max}$ ∼ $N_s^3$
