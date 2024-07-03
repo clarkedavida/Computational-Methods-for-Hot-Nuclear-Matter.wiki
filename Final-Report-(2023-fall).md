@@ -33,11 +33,15 @@ In this study, we look for this origin of this discrepancy. In order to investig
 
 In our previous report, we did not go over the topic of fitting our data to a function. In this section, we aim to introduce the problem of fitting data, and to emphasize the importance of minimizing the chi-squared ($\chi^2$) statistic.
 
-Fitting curves to data is a fundamental problem in data analysis and is important for deriving meaningful insights from our experimental results. There are two primary approaches to curve fitting: one where the form of the fit function is known a priori and another where no such assumption is made.
+Fitting curves to data is a fundamental problem in data analysis and is crucial for deriving meaningful insights from our experimental results. In the context of our study on the deconfinement temperature in pure SU(3), fitting allows us to extract key information from our lattice QCD simulations, such as the critical temperature and its associated uncertainties.
 
-When the fit function is predetermined, the goal is to estimate the parameters that minimize the discrepancy between the data points and the model. This discrepancy is quantified using $\chi^2$, under the assumption that the data points are independent Gaussian measurements with known standard deviations. Minimizing $\chi^2$ aligns with the maximum likelihood method, providing a robust framework for parameter estimation and error analysis.
+There are two primary approaches to curve fitting: one where the form of the fit function is known a priori and another where no such assumption is made.
 
-In cases where the functional form of the fit is unknown, spline fitting offers a flexible alternative. We will discuss this in the next section.
+When the fit function is predetermined, such as when we have theoretical expectations for how the Polyakov loop should behave near the critical temperature, our goal is to estimate the parameters that minimize the discrepancy between the data points and the model. This discrepancy is quantified using $\chi^2$, under the assumption that the data points are independent Gaussian measurements with known standard deviations. Minimizing $\chi^2$ aligns with the maximum likelihood method, providing a robust framework for parameter estimation and error analysis.
+
+In cases where the functional form of the fit is unknown, such as when we're trying to locate the inflection point in the Polyakov loop data without making strong assumptions about its behavior, spline fitting offers a flexible alternative. We will discuss this approach in more detail in the next section.
+
+By carefully applying these fitting techniques to our lattice QCD data, we can more accurately determine the deconfinement temperature and assess the systematic errors in our calculations, addressing the discrepancies we found in our previous study.
 
 
 ## Introduction: Splines
