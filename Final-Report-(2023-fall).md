@@ -307,7 +307,7 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear r
 ![finiteSizeNt12Ns18](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns18.png)
 ![finiteSizeNt12Ns24](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns24.png)
 ![finiteSizeNt12Ns36](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns36.png)
-![finiteSizeNt12Ns48](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns48.png)
+![finiteSizeNt12Ns48](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns48.svg)
 ![finiteSizeNt12Ns60](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns60.png)
 
 ![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.png)
