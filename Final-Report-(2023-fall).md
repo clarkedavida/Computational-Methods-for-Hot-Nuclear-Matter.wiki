@@ -303,6 +303,10 @@ The location of these peaks corresponds closely to the deconfinement temperature
 
 In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear relationship observed in this plot strongly supports the expected scaling behavior for a first-order phase transition. We performed a linear fit to this data, which yielded a $\chi^2$/d.o.f of 0.022, indicating an excellent fit to the $N_s^3$ scaling law.
 
+### Finite size scaling: Reweighting
+
+![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.png)
+
 ## Acknowledgements
 
 We would like to thank the folks organizing the Science Research Initiative (SRI) for managing that framework, without which this project would not exist. DAC is especially grateful for their support, patience, and encouragement.
