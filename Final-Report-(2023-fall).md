@@ -293,13 +293,13 @@ $\chi_{max}$ ∼ $N_s^3$
 
 To test this scaling behavior, we performed simulations at various spatial lattice sizes while keeping the temporal extent $N_\tau$ fixed.
 
-![Chi_overT](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.png)
+![Chi_overT](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_overT.svg)
 
 This figure shows the Polyakov loop susceptibility $\chi$ over temperature $T$ as a function of temperature for different spatial lattice sizes $N_s$. As $N_s$ increases, we observe that the peak in $\chi$ becomes more pronounced and narrower. This behavior is consistent with what we expect near a first-order phase transition, where the susceptibility diverges in the thermodynamic limit as we take the lattice size to infinity.
 
 The location of these peaks corresponds closely to the deconfinement temperatures we reported in our previous study, providing further evidence that we are indeed observing the deconfinement phase transition.
 
-![Chi_max_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.png)
+![Chi_max_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.svg)
 
 In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear relationship observed in this plot strongly supports the expected scaling behavior for a first-order phase transition. We performed a linear fit to this data, which yielded a $\chi^2$/d.o.f of 0.022, indicating an excellent fit to the $N_s^3$ scaling law.
 
@@ -310,7 +310,7 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear r
 ![finiteSizeNt12Ns48](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns48.svg)
 ![finiteSizeNt12Ns60](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSizeNt12Ns60.svg)
 
-![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.png)
+![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.svg)
 
 ## Acknowledgements
 
