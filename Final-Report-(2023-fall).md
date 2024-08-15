@@ -314,6 +314,14 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear r
 
 ![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.svg)
 
+0.063
+
+![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_power_law_fit.svg)
+
+2.55685113e+00
+8.71165321e-02
+0.23
+
 ## Acknowledgements
 
 We would like to thank the folks organizing the Science Research Initiative (SRI) for managing that framework, without which this project would not exist. DAC is especially grateful for their support, patience, and encouragement.
