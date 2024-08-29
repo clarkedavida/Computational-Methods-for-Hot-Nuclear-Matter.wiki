@@ -314,7 +314,7 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear r
 
 ![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.svg)
 
-0.063
+We also plotted $\chi_{max}$ as a function of $N_s^3$ for our reweighted data. Here, we find a $\chi^2$/d.o.f of 0.063
 
 ![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_power_law_fit.svg)
 
