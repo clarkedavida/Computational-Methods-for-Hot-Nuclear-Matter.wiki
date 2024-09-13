@@ -319,7 +319,7 @@ The location of these peaks corresponds closely to the deconfinement temperature
 
 ![Chi_max_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit.svg)
 
-In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear relationship observed in this plot strongly supports the expected scaling behavior for a first-order phase transition. We performed a linear fit to this data, which yielded a $\chi^2$/d.o.f of 0.022, indicating an excellent fit to the $N_s^3$ scaling law.
+In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$, using our $N_s = 36,\ 48,\ 60$ data points. The linear relationship observed in this plot strongly supports the expected scaling behavior for a first-order phase transition. We performed a linear fit to this data, which yielded a $\chi^2$/d.o.f of 0.022, indicating an excellent fit to the $N_s^3$ scaling law.
 
 ### Finite size scaling: Reweighting
 ![finiteSizeNt12Ns18](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSize_RW/finiteSizeNt12Ns18.svg)
@@ -330,11 +330,11 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear r
 
 ![Chi_max_fit_RW](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_fit_RW.svg)
 
-We also plotted $\chi_{max}$ as a function of $N_s^3$ for our reweighted data. Here, we find a $\chi^2$/d.o.f of 0.063.
+We also plotted $\chi_{max}$ as a function of $N_s^3$ for our reweighted data, again using $N_s = 36,\ 48,\ 60$ data points. Here, we find a $\chi^2$/d.o.f of 0.063.
 
 ![Chi_max_log_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_log_fit_high.svg)
 
-As a further investigation, we performed a power law fit of the form ```log(y) = A + B * log(x)``` to our data. This was intended to serve as a sanity check for our linear fits and to rule out the possibility of a second-order phase transition. The fit yielded an exponent of 2.61(23) with a $\chi^2$/d.o.f of 0.06. While this exponent deviates from the expected value of 3 for a first-order transition, it's important to note the limitations of this fit. Our analysis required at least 3 data points with a two-parameter fit, which forced the inclusion of lower $N_s$ data points. These lower $N_s$ points are more susceptible to finite size effects as they are "too far away" from the thermodynamic limit, potentially affecting our fit results. We generated larger $N_s = 72,\ 84$ configurations. Which were able to get closer to our expected value of 3, showing again how these smaller $N_s$ lattices deviate from the expected scaling behavior.
+As a further investigation, we performed a power law fit of the form ```log(y) = A + B * log(x)``` to our data. This was intended to serve as a sanity check for our linear fits and to rule out the possibility of a second-order phase transition. The fit yielded an exponent of 2.61(23) with a $\chi^2$/d.o.f of 0.06. While this exponent deviates from the expected value of 3 for a first-order transition, it's important to note the limitations of this fit. Our analysis required at least 3 data points with a two-parameter fit, which forced the inclusion of lower $N_s$ data points. These lower $N_s$ points are more susceptible to finite size effects as they are "too far away" from the thermodynamic limit, potentially affecting our fit results. We generated larger $N_s = 72,\ 84$ configurations which were able to get closer to our expected value of 3, showing again how these smaller $N_s$ lattices deviate from the expected scaling behavior.
 
 ## Acknowledgements
 
