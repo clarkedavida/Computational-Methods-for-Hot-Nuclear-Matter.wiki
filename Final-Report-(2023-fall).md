@@ -332,7 +332,7 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$. The linear r
 
 We also plotted $\chi_{max}$ as a function of $N_s^3$ for our reweighted data. Here, we find a $\chi^2$/d.o.f of 0.063.
 
-![Chi_max_log_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_log_fit_high.svg.svg)
+![Chi_max_log_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_log_fit_high.svg)
 
 As a further investigation, we performed a power law fit of the form ```A + B * (x**C)``` to our data. This was intended to serve as a sanity check for our linear fits and to rule out the possibility of a second-order phase transition. The fit yielded an exponent of 2.557(87) with a $\chi^2$/d.o.f of 0.23. While this exponent deviates from the expected value of 3 for a first-order transition, it's important to note the limitations of this fit. Our analysis required at least four data points with a three-parameter fit, which forced the inclusion of lower $N_s$ data points. These lower $N_s$ points are more susceptible to finite size effects as they are "too far away" from the thermodynamic limit, potentially affecting our fit results.
 
