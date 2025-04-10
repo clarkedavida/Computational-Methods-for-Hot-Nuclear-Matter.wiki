@@ -91,7 +91,7 @@ for Nt in Nts:
 
 This code snippet demonstrates how we used natural cubic splines to interpolate our Polyakov loop data and extract the deconfinement temperature $T_d$. We first read in the data, convert it to physical units, create a spline interpolation, and then find the inflection point of this spline. The error on $T_d$ is estimated using a bootstrap method.
 
-![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/spline_ex.svg)
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/otherFigures/spline_ex.svg)
 
 This plot depicts a spline interpolation of data from our higher statistic $N_\tau = 12$, $N_s = 36$ data plotting $\langle |P| \rangle$ against $T$.
 
