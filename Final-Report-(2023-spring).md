@@ -384,7 +384,7 @@ and error given by their corresponding estimators. We use 300 bootstrap samples 
 
 ## Results: deconfinement temperature
 
-![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/allPloop.png)
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/otherFigures/allPloop.png)
 
 In the above figure we show $\langle |P|\rangle$ as a function of $T$. Since we work in a finite volume, there will be no sharp jump in
 $\langle |P|\rangle$. Instead, we estimate $T_d(N_\tau)$ by the inflection point. The inflection point is found by doing a natural cubic spline fit,
@@ -400,7 +400,7 @@ indicate the estimated inflection point location along with its statistical erro
 | 14 | 318.50(54) |
 
 
-![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/contExtrap.png)
+![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/otherFigures/contExtrap.png)
 
 Next we attempt to find the continuum-limit value of $T_d\equiv T_d(N_\tau=\infty)$. We use a two-parameter fit of the form
 
