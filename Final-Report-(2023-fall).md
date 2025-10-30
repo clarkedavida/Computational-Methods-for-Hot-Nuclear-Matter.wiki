@@ -27,7 +27,7 @@ called _reweighting_. Since we lacked reweighting software for our last study, w
 this inflection point using splines. Ultimately we found a result that disagrees with the literature
 result by roughly 2%.
 
-In this study, we look for this origin of this discrepancy. In order to investigate its origin, we simulated at finer lattice spacings, cross-checked our finite size effects, and most importantly, implemented reweighting. We find XXX.
+In this study, we look for this origin of this discrepancy. In order to investigate its origin, we simulated at finer lattice spacings, cross-checked our finite size effects, and most importantly, implemented reweighting. We find that these improvements bring our $T_d$ determination into agreement with the literature within uncertainties; see **Results & comparison**.
 
 ## Introduction: Fitting data
 
@@ -94,6 +94,10 @@ This code snippet demonstrates how we used natural cubic splines to interpolate 
 ![](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/otherFigures/spline_ex.svg)
 
 This plot depicts a spline interpolation of data from our higher statistic $N_\tau = 12$, $N_s = 36$ data plotting $\langle |P| \rangle$ against $T$.
+
+## Methods — spline extraction of $T_d$
+
+We interpolate $\langle|P|\rangle(T)$ with a **natural cubic spline** and locate $T_d$ at the **inflection point**; uncertainties come from a **Gaussian bootstrap** over input points.
 
 ## Introduction: reweighting
 
@@ -303,6 +307,15 @@ statistics are summarized in the table below.
 
 ## Results: Improved continuum-limit extrapolation
 
+## Continuum-limit extrapolation (BMA)
+
+We account for fit-model uncertainty in the $a\to0$ extrapolation with **Bayesian Model Averaging (BMA)** [[5]](#5), which combines multiple plausible fit forms weighted by their evidence. Within our statistics, the BMA-weighted continuum estimate aligns with the literature continuum, and BMA suggests the canonical literature error may be mildly underestimated.
+
+## Results & comparison
+
+Using the spline-inflection method with bootstrap errors we obtain **$T_d = 0.7429(50)$**, while Ferrenberg–Swendsen reweighting gives **$T_d = 0.724(15)$**. Both are consistent with literature values **0.7457(45)** (and literature with BMA **0.7420(54)**); the spline result tracks the BMA/literature central value more closely in our statistics regime.
+
+
 ## Results: Finite size scaling
 
 As discussed earlier, critical phenomena are characterized by scaling laws, which describe how physical observables change with control parameters like system size and temperature. For a first-order phase transition, which is expected in pure SU(3), we anticipate that the maximum of the Polyakov loop susceptibility, $\chi_{max}$, should scale with the spatial lattice size $N_s$ as:
@@ -324,6 +337,11 @@ In this next figure, we plot $\chi_{max}$ as a function of $N_s^3$, using our $N
 ![Chi_max_log_fit](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/Chi_max_log_fit_high.svg)
 
 As a further investigation, we performed a fit of the form ```log(y) = A + B * log(x)``` to our data. This was intended to serve as a sanity check for our linear fits and to rule out the possibility of a second-order phase transition. The fit yielded an exponent of 2.61(23) with a $\chi^2$/d.o.f of 0.06. While this exponent deviates from the expected value of 3 for a first-order transition, it's important to note the limitations of this fit. Our analysis required at least 3 data points with a two-parameter fit, which forced the inclusion of lower $N_s$ data points. These lower $N_s$ points are more susceptible to finite size effects as they are "too far away" from the thermodynamic limit, potentially affecting our fit results. We generated larger $N_s = 72,\ 84$ configurations which were able to get closer to our expected value of 3, showing again how these smaller $N_s$ lattices deviate from the expected scaling behavior.
+
+### Finite-size note
+
+A dedicated check indicates finite-size effects shift the central value by **~0.1%**, well below our quoted statistical uncertainty. 
+
 
 ### Finite size scaling: Reweighting
 ![finiteSizeNt12Ns18](https://github.com/clarkedavida/Computational-Methods-for-Hot-Nuclear-Matter/blob/main/finiteSize_RW/finiteSizeNt12Ns18.svg)
@@ -356,6 +374,10 @@ M. Fukugita, M. Okawa, and A. Ukawa, "Finite-size scaling study of the deconfini
 <a id="4">[4]</a> 
 A. Francis et al. "Critical point and scale setting in SU(3) plasma: An update", Phys. Rev. D, 91(9):096002,
 2015.
+
+
+<a id="5">[5]</a>
+W. I. Jay and E. T. Neil, "Bayesian model averaging for analysis of lattice field theory results", Phys. Rev. D 103, 114502 (2021).
 
 ## Author contributions
 
